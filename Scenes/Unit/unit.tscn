@@ -1,0 +1,65 @@
+[gd_scene load_steps=9 format=3 uid="uid://dp3vb271t5osr"]
+
+[ext_resource type="Script" uid="uid://br7xkva3gvoei" path="res://Script/unit.gd" id="1_15sed"]
+[ext_resource type="Texture2D" uid="uid://bjgvjtpm1bg8j" path="res://assets/sprites/rogues-outline.png" id="1_hgpyh"]
+[ext_resource type="Resource" uid="uid://dj1s8jjcb1t2u" path="res://data/units/Dredmour.tres" id="2_ladk0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hgpyh"]
+size = Vector2(36, 36)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hgpyh"]
+bg_color = Color(0.17, 0.0476, 0.12512, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_15sed"]
+bg_color = Color(0.427, 0.7, 0.4634, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.168627, 0.0470588, 0.12549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ladk0"]
+bg_color = Color(0.168627, 0.0470588, 0.12549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iuf4a"]
+bg_color = Color(0.427, 0.61355, 0.7, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.168627, 0.0470588, 0.12549, 1)
+
+[node name="Unit" type="Area2D"]
+script = ExtResource("1_15sed")
+stats = ExtResource("2_ladk0")
+
+[node name="Skin" type="Sprite2D" parent="."]
+position = Vector2(16, 8)
+texture = ExtResource("1_hgpyh")
+region_enabled = true
+region_rect = Rect2(128, 128, 32, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+position = Vector2(16, 8)
+shape = SubResource("RectangleShape2D_hgpyh")
+
+[node name="HealthBar" type="ProgressBar" parent="."]
+offset_left = 1.0
+offset_top = -15.0
+offset_right = 31.0
+offset_bottom = -11.0
+theme_override_styles/background = SubResource("StyleBoxFlat_hgpyh")
+theme_override_styles/fill = SubResource("StyleBoxFlat_15sed")
+value = 50.0
+show_percentage = false
+
+[node name="ManaBar" type="ProgressBar" parent="."]
+offset_left = 2.0
+offset_top = -12.0
+offset_right = 30.0
+offset_bottom = -9.0
+theme_override_styles/background = SubResource("StyleBoxFlat_ladk0")
+theme_override_styles/fill = SubResource("StyleBoxFlat_iuf4a")
+value = 50.0
+show_percentage = false
