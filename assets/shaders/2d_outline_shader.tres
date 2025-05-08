@@ -1,9 +1,9 @@
 [gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://bb8m5fhpi4wqn"]
 
-[ext_resource type="Shader" path="res://assets/shaders/2d_outline.gdshader" id="1_jrprq"]
+[ext_resource type="Shader" uid="uid://bluwo8510m7m1" path="res://assets/shaders/2d_outline.gdshader" id="1_jrprq"]
 
 [resource]
 resource_local_to_scene = true
 shader = ExtResource("1_jrprq")
-shader_parameter/line_color = Color(1, 1, 1, 1)
+shader_parameter/line_color = Color(0.833447, 0.717756, 0.992255, 1)
 shader_parameter/line_thickness = 0

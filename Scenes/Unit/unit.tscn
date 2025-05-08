@@ -1,8 +1,12 @@
-[gd_scene load_steps=9 format=3 uid="uid://dp3vb271t5osr"]
+[gd_scene load_steps=13 format=3 uid="uid://dp3vb271t5osr"]
 
 [ext_resource type="Script" uid="uid://br7xkva3gvoei" path="res://Script/unit.gd" id="1_15sed"]
 [ext_resource type="Texture2D" uid="uid://bjgvjtpm1bg8j" path="res://assets/sprites/rogues-outline.png" id="1_hgpyh"]
 [ext_resource type="Resource" uid="uid://dj1s8jjcb1t2u" path="res://data/units/Dredmour.tres" id="2_ladk0"]
+[ext_resource type="Material" uid="uid://bb8m5fhpi4wqn" path="res://assets/shaders/2d_outline_shader.tres" id="3_jbdwb"]
+[ext_resource type="Script" uid="uid://dud5b2ur7bf8q" path="res://components/drag_and_drop.gd" id="4_iuf4a"]
+[ext_resource type="Script" uid="uid://b4vnem6vhe71b" path="res://components/velocity_based_rotation.gd" id="5_ulevp"]
+[ext_resource type="Script" uid="uid://b7bl3nun7j84k" path="res://components/outline_highlighter.gd" id="7_kakeo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgpyh"]
 size = Vector2(36, 36)
@@ -32,8 +36,12 @@ border_color = Color(0.168627, 0.0470588, 0.12549, 1)
 [node name="Unit" type="Area2D"]
 script = ExtResource("1_15sed")
 stats = ExtResource("2_ladk0")
+metadata/_edit_group_ = true
 
-[node name="Skin" type="Sprite2D" parent="."]
+[node name="Visuals" type="CanvasGroup" parent="."]
+material = ExtResource("3_jbdwb")
+
+[node name="Skin" type="Sprite2D" parent="Visuals"]
 position = Vector2(16, 8)
 texture = ExtResource("1_hgpyh")
 region_enabled = true
@@ -63,3 +71,22 @@ theme_override_styles/background = SubResource("StyleBoxFlat_ladk0")
 theme_override_styles/fill = SubResource("StyleBoxFlat_iuf4a")
 value = 50.0
 show_percentage = false
+
+[node name="DragAndDrop" type="Node" parent="." node_paths=PackedStringArray("target")]
+script = ExtResource("4_iuf4a")
+target = NodePath("..")
+
+[node name="VelocityRotation" type="Node" parent="." node_paths=PackedStringArray("target")]
+script = ExtResource("5_ulevp")
+target = NodePath("../Visuals/Skin")
+lerp_seconds = 0.3
+rotation_multiplier = 50
+
+[node name="OutlineHighlighter" type="Node" parent="." node_paths=PackedStringArray("visuals")]
+script = ExtResource("7_kakeo")
+visuals = NodePath("../Visuals")
+outline_color = Color(0.835294, 0.717647, 0.992157, 1)
+outline_thickness = 1
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

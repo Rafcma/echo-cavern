@@ -1,8 +1,8 @@
 res://Scenes/Arena/arena.tscn
 res://Scenes/Arena/tileset.tres
-res://Script/arena.gd
 res://Scenes/Unit/unit.tscn
-res://data/units/units_stats.gd
-res://Script/unit.gd
-res://data/units/Dredmour.tres
 res://components/drag_and_drop.gd
+res://components/velocity_based_rotation.gd
+res://assets/shaders/2d_outline_shader.tres
+res://components/outline_highlighter.gd
+res://Script/unit.gd
