@@ -1,0 +1,9 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://cqvupu5lv1vrp"]
+
+[ext_resource type="Script" uid="uid://cey1kafidxgjy" path="res://data/player/player_stats.gd" id="1_o1dyv"]
+
+[resource]
+script = ExtResource("1_o1dyv")
+gold = 30
+xp = 0
+level = 0

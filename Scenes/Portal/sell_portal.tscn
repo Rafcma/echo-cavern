@@ -1,0 +1,70 @@
+[gd_scene load_steps=9 format=3 uid="uid://7odo4ui55xc"]
+
+[ext_resource type="Material" uid="uid://bb8m5fhpi4wqn" path="res://assets/shaders/2d_outline_shader.tres" id="1_ddl06"]
+[ext_resource type="Script" uid="uid://cedtww4yxuw8e" path="res://Scenes/Portal/sell_portal.gd" id="1_ps1pd"]
+[ext_resource type="Texture2D" uid="uid://b1ro1ssup7dcp" path="res://assets/sprites/tiles.png" id="2_t5woa"]
+[ext_resource type="Script" uid="uid://b7bl3nun7j84k" path="res://components/outline_highlighter.gd" id="3_ejxmx"]
+[ext_resource type="Theme" uid="uid://dfwyixi7xkn7k" path="res://assets/theme/game_theme.tres" id="4_ejxmx"]
+[ext_resource type="Texture2D" uid="uid://uprkqdmiyl7r" path="res://assets/sprites/coin.png" id="6_ps1pd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ps1pd"]
+radius = 20.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_stsw5"]
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 0.690196)
+
+[node name="SellPortal" type="Area2D"]
+script = ExtResource("1_ps1pd")
+
+[node name="Visuals" type="CanvasGroup" parent="."]
+material = ExtResource("1_ddl06")
+
+[node name="Sprite2D" type="Sprite2D" parent="Visuals"]
+position = Vector2(16, 16)
+texture = ExtResource("2_t5woa")
+region_enabled = true
+region_rect = Rect2(192, 544, 32, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+position = Vector2(16, 16)
+shape = SubResource("CircleShape2D_ps1pd")
+
+[node name="OutlineHighlighter" type="Node" parent="." node_paths=PackedStringArray("visuals")]
+script = ExtResource("3_ejxmx")
+visuals = NodePath("../Visuals")
+outline_color = Color(0.835294, 0.717647, 0.992157, 1)
+
+[node name="Label" type="Label" parent="."]
+custom_minimum_size = Vector2(32, 0)
+offset_top = 36.0
+offset_right = 32.0
+offset_bottom = 54.0
+theme = ExtResource("4_ejxmx")
+text = "sell"
+label_settings = SubResource("LabelSettings_stsw5")
+horizontal_alignment = 1
+
+[node name="Gold" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+offset_top = 52.0
+offset_right = 32.0
+offset_bottom = 70.0
+alignment = 1
+
+[node name="GoldLabel" type="Label" parent="Gold"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("4_ejxmx")
+text = "99"
+label_settings = SubResource("LabelSettings_stsw5")
+horizontal_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Gold"]
+custom_minimum_size = Vector2(16, 0)
+layout_mode = 2
+texture = ExtResource("6_ps1pd")
+expand_mode = 1
+stretch_mode = 5

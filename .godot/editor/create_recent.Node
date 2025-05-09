@@ -1,9 +1,12 @@
+TextureRect
+HBoxContainer
+Label
 Node
-CanvasGroup
-ProgressBar
 CollisionShape2D
 Sprite2D
+CanvasGroup
 Area2D
+Node2D
+ProgressBar
 GPUParticles2D
 TileMapLayer
-Node2D

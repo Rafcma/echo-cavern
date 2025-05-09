@@ -1,8 +1,6 @@
-res://Scenes/Arena/arena.tscn
-res://Scenes/Arena/tileset.tres
-res://Scenes/Unit/unit.tscn
-res://components/drag_and_drop.gd
-res://components/velocity_based_rotation.gd
+res://Scenes/Portal/sell_portal.tscn
 res://assets/shaders/2d_outline_shader.tres
-res://components/outline_highlighter.gd
-res://Script/unit.gd
+res://Scenes/Arena/tileset.tres
+res://assets/theme/game_theme.tres
+res://Scenes/Arena/arena.tscn
+res://Scenes/Unit/unit.tscn

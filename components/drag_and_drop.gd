@@ -2,7 +2,7 @@ class_name DragAndDrop
 extends Node
 
 signal drag_canceled(starting_position: Vector2)
-signal drag_started(starting_position: Vector2)
+signal drag_started
 signal dropped(starting_position: Vector2)
 
 @export var enabled: bool = true
@@ -17,7 +17,7 @@ func _ready() -> void:
 	target.input_event.connect(_on_target_input_event.unbind(1))
 
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if dragging and target:
 		target.global_position = target.get_global_mouse_position() + offset
 	

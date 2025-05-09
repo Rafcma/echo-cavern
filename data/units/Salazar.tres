@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://c30237lrha4xu"]
+
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_odykb"]
+
+[resource]
+script = ExtResource("1_odykb")
+name = "Dredmour"
+rarity = 2
+gold_cost = 4
+skin_coordinates = Vector2i(3, 3)
+metadata/_custom_type_script = "uid://chxgtcdge7max"
