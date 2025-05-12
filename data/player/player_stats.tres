@@ -1,4 +1,4 @@
-[gd_resource type="Resource" load_steps=2 format=3 uid="uid://cqvupu5lv1vrp"]
+[gd_resource type="Resource" script_class="PlayerStats" load_steps=2 format=3 uid="uid://cqvupu5lv1vrp"]
 
 [ext_resource type="Script" uid="uid://cey1kafidxgjy" path="res://data/player/player_stats.gd" id="1_o1dyv"]
 

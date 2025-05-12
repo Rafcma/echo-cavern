@@ -24,7 +24,7 @@ func get_combined_unit_count() -> int:
 	return 3 ** (tier-1)
 
 func get_gold_value() -> int:
-	return gold_cost * get_combined_unit_count() - 1
+	return gold_cost * get_combined_unit_count()
 
 func _set_tier(value: int) -> void:
 	tier = value

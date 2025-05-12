@@ -1,6 +1,11 @@
-res://Scenes/Portal/sell_portal.tscn
+res://Scenes/Arena/arena.tscn
 res://assets/shaders/2d_outline_shader.tres
 res://Scenes/Arena/tileset.tres
-res://assets/theme/game_theme.tres
-res://Scenes/Arena/arena.tscn
 res://Scenes/Unit/unit.tscn
+res://Scenes/Portal/sell_portal.tscn
+res://Scenes/Portal/sell_portal.gd
+res://data/player/player_stats.tres
+res://data/units/Dredmour.tres
+res://data/units/units_stats.gd
+res://Script/arena.gd
+res://data/units/Salazar.tres

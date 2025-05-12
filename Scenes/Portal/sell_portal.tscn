@@ -34,7 +34,8 @@ shape = SubResource("CircleShape2D_ps1pd")
 [node name="OutlineHighlighter" type="Node" parent="." node_paths=PackedStringArray("visuals")]
 script = ExtResource("3_ejxmx")
 visuals = NodePath("../Visuals")
-outline_color = Color(0.835294, 0.717647, 0.992157, 1)
+outline_color = Color(0.386566, 0.0729383, 0.618695, 1)
+outline_thickness = 1
 
 [node name="Label" type="Label" parent="."]
 custom_minimum_size = Vector2(32, 0)
@@ -68,3 +69,6 @@ layout_mode = 2
 texture = ExtResource("6_ps1pd")
 expand_mode = 1
 stretch_mode = 5
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="area_exited" from="." to="." method="_on_area_exited"]
