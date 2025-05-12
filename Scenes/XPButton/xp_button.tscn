@@ -1,0 +1,64 @@
+[gd_scene load_steps=10 format=3 uid="uid://b03275xde8apg"]
+
+[ext_resource type="StyleBox" uid="uid://5qdjlavnhcfk" path="res://assets/theme/shop_button_hover.tres" id="1_simbo"]
+[ext_resource type="StyleBox" uid="uid://mgcn15cjl08u" path="res://assets/theme/shop_button_pressed.tres" id="2_vtfk2"]
+[ext_resource type="StyleBox" uid="uid://c3ias4kwkl52j" path="res://assets/theme/shop_button_normal.tres" id="3_xcgcg"]
+[ext_resource type="FontFile" uid="uid://8di0jvr25vat" path="res://assets/font/m5x7.ttf" id="4_0jh40"]
+[ext_resource type="Script" uid="uid://ty8hg3wadqf1" path="res://Scenes/XPButton/xp_button.gd" id="4_vtfk2"]
+[ext_resource type="Texture2D" uid="uid://uprkqdmiyl7r" path="res://assets/sprites/coin.png" id="5_m7sp0"]
+[ext_resource type="Resource" uid="uid://cqvupu5lv1vrp" path="res://data/player/player_stats.tres" id="5_xcgcg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xcgcg"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_pseob"]
+font = ExtResource("4_0jh40")
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="XPButton" type="Button"]
+custom_minimum_size = Vector2(30, 30)
+offset_right = 8.0
+offset_bottom = 8.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_xcgcg")
+theme_override_styles/hover = ExtResource("1_simbo")
+theme_override_styles/pressed = ExtResource("2_vtfk2")
+theme_override_styles/normal = ExtResource("3_xcgcg")
+script = ExtResource("4_vtfk2")
+player_stats = ExtResource("5_xcgcg")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="XPLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "+XP"
+label_settings = SubResource("LabelSettings_pseob")
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="XPLabel2" type="Label" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "4"
+label_settings = SubResource("LabelSettings_pseob")
+horizontal_alignment = 1
+
+[node name="GoldIcon" type="TextureRect" parent="VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(8, 0)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("5_m7sp0")
+expand_mode = 1
+stretch_mode = 5
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

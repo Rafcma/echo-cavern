@@ -5,7 +5,8 @@
 [resource]
 script = ExtResource("1_c36mw")
 name = "Hanzo"
-rarity = 1
+rarity = 2
 gold_cost = 2
+tier = 1
 skin_coordinates = Vector2i(4, 2)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

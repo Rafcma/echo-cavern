@@ -1,0 +1,36 @@
+[gd_scene load_steps=7 format=3 uid="uid://bjkq8iq61qgn4"]
+
+[ext_resource type="Script" uid="uid://bxna3pn5kobaq" path="res://Scenes/GoldDisplay/gold_display.gd" id="1_dxaf5"]
+[ext_resource type="Theme" uid="uid://dfwyixi7xkn7k" path="res://assets/theme/game_theme.tres" id="1_kt78j"]
+[ext_resource type="Texture2D" uid="uid://uprkqdmiyl7r" path="res://assets/sprites/coin.png" id="2_dxaf5"]
+[ext_resource type="Resource" uid="uid://cqvupu5lv1vrp" path="res://data/player/player_stats.tres" id="2_pbw2k"]
+[ext_resource type="FontFile" uid="uid://8di0jvr25vat" path="res://assets/font/m5x7.ttf" id="4_523qh"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_pbw2k"]
+font = ExtResource("4_523qh")
+font_size = 19
+shadow_size = 3
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="GoldDisplay" type="HBoxContainer"]
+custom_minimum_size = Vector2(32, 18)
+offset_right = 32.0
+offset_bottom = 18.0
+alignment = 2
+script = ExtResource("1_dxaf5")
+player_stats = ExtResource("2_pbw2k")
+
+[node name="Gold" type="Label" parent="."]
+layout_mode = 2
+theme = ExtResource("1_kt78j")
+text = "99"
+label_settings = SubResource("LabelSettings_pbw2k")
+horizontal_alignment = 3
+vertical_alignment = 2
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(12, 0)
+layout_mode = 2
+texture = ExtResource("2_dxaf5")
+expand_mode = 1
+stretch_mode = 5

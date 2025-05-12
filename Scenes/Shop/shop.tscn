@@ -1,0 +1,70 @@
+[gd_scene load_steps=8 format=3 uid="uid://dtf34ld66ukmp"]
+
+[ext_resource type="PackedScene" uid="uid://bjkq8iq61qgn4" path="res://Scenes/GoldDisplay/gold_display.tscn" id="1_274ew"]
+[ext_resource type="Script" uid="uid://c2nf1wxspaejp" path="res://Scenes/Shop/shop.gd" id="1_rjc2l"]
+[ext_resource type="Resource" uid="uid://cqvupu5lv1vrp" path="res://data/player/player_stats.tres" id="2_fobo1"]
+[ext_resource type="PackedScene" uid="uid://ck4kwxj8nlq2q" path="res://Scenes/UnitCard/unit_card.tscn" id="2_rjc2l"]
+[ext_resource type="PackedScene" uid="uid://b03275xde8apg" path="res://Scenes/XPButton/xp_button.tscn" id="3_fobo1"]
+[ext_resource type="PackedScene" uid="uid://c85fnfq24dbsn" path="res://Scenes/RerollButton/reroll_button.tscn" id="4_oqg8q"]
+[ext_resource type="PackedScene" uid="uid://xubn8n5ej7wc" path="res://Scenes/XP_Tracker/xp_tracker.tscn" id="5_kcc5r"]
+
+[node name="Shop" type="VBoxContainer"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -129.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = 352.0
+grow_horizontal = 0
+theme_override_constants/separation = 12
+script = ExtResource("1_rjc2l")
+player_stats = ExtResource("2_fobo1")
+
+[node name="Top" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="GoldDisplay" parent="Top" instance=ExtResource("1_274ew")]
+layout_mode = 2
+
+[node name="ShopCards" type="VBoxContainer" parent="Top"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="UnitCard" parent="Top/ShopCards" instance=ExtResource("2_rjc2l")]
+layout_mode = 2
+
+[node name="UnitCard2" parent="Top/ShopCards" instance=ExtResource("2_rjc2l")]
+layout_mode = 2
+
+[node name="UnitCard3" parent="Top/ShopCards" instance=ExtResource("2_rjc2l")]
+layout_mode = 2
+
+[node name="UnitCard4" parent="Top/ShopCards" instance=ExtResource("2_rjc2l")]
+layout_mode = 2
+
+[node name="UnitCard5" parent="Top/ShopCards" instance=ExtResource("2_rjc2l")]
+layout_mode = 2
+
+[node name="Bottom" type="HBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+alignment = 2
+
+[node name="XPButton" parent="Bottom" instance=ExtResource("3_fobo1")]
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="RerollAndXP" type="VBoxContainer" parent="Bottom"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="RerollButton" parent="Bottom/RerollAndXP" instance=ExtResource("4_oqg8q")]
+layout_mode = 2
+
+[node name="XPTracker" parent="Bottom/RerollAndXP" instance=ExtResource("5_kcc5r")]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[connection signal="pressed" from="Bottom/RerollAndXP/RerollButton" to="." method="_on_reroll_button_pressed"]

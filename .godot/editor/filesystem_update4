@@ -4,3 +4,16 @@ res://Scenes/Arena/tileset.tres
 res://data/player/player_stats.tres
 res://Scenes/Unit/unit.tscn
 res://Scenes/Portal/sell_portal.tscn
+res://Scenes/Shop/shop.tscn
+res://Scenes/GoldDisplay/gold_display.tscn
+res://Scenes/UnitCard/unit_card.tscn
+res://Scenes/UnitCard/unit_card.gd
+res://data/units/Hanzo.tres
+res://Scenes/RerollButton/reroll_button.gd
+res://Scenes/RerollButton/reroll_button.tscn
+res://data/player/player_stats.gd
+res://Scenes/XP_Tracker/xp_tracker.tscn
+res://Scenes/XP_Tracker/xp_tracker.gd
+res://Scenes/XPButton/xp_button.tscn
+res://Scenes/XPButton/xp_button.gd
+res://Scenes/Shop/shop.gd
