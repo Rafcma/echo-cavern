@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://bou5xbr8rh3w8"]
+
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_depum"]
+
+[resource]
+script = ExtResource("1_depum")
+name = "J.O.E."
+rarity = 3
+gold_cost = 4
+tier = 1
+pool_count = 3
+skin_coordinates = Vector2i(3, 1)
+metadata/_custom_type_script = "uid://chxgtcdge7max"

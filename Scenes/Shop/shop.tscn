@@ -1,8 +1,9 @@
-[gd_scene load_steps=8 format=3 uid="uid://dtf34ld66ukmp"]
+[gd_scene load_steps=9 format=3 uid="uid://dtf34ld66ukmp"]
 
 [ext_resource type="PackedScene" uid="uid://bjkq8iq61qgn4" path="res://Scenes/GoldDisplay/gold_display.tscn" id="1_274ew"]
 [ext_resource type="Script" uid="uid://c2nf1wxspaejp" path="res://Scenes/Shop/shop.gd" id="1_rjc2l"]
 [ext_resource type="Resource" uid="uid://cqvupu5lv1vrp" path="res://data/player/player_stats.tres" id="2_fobo1"]
+[ext_resource type="Resource" uid="uid://07o77348c2pe" path="res://data/unit_pool/unit_pool.tres" id="2_oqg8q"]
 [ext_resource type="PackedScene" uid="uid://ck4kwxj8nlq2q" path="res://Scenes/UnitCard/unit_card.tscn" id="2_rjc2l"]
 [ext_resource type="PackedScene" uid="uid://b03275xde8apg" path="res://Scenes/XPButton/xp_button.tscn" id="3_fobo1"]
 [ext_resource type="PackedScene" uid="uid://c85fnfq24dbsn" path="res://Scenes/RerollButton/reroll_button.tscn" id="4_oqg8q"]
@@ -19,6 +20,7 @@ offset_bottom = 352.0
 grow_horizontal = 0
 theme_override_constants/separation = 12
 script = ExtResource("1_rjc2l")
+unit_pool = ExtResource("2_oqg8q")
 player_stats = ExtResource("2_fobo1")
 
 [node name="Top" type="HBoxContainer" parent="."]

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://yemsyt0hxy0v"]
+
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_lvb48"]
+
+[resource]
+script = ExtResource("1_lvb48")
+name = "Hanzo"
+rarity = 2
+gold_cost = 3
+tier = 1
+pool_count = 5
+skin_coordinates = Vector2i(4, 2)
+metadata/_custom_type_script = "uid://chxgtcdge7max"

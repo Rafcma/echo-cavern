@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://byemf2704oc25"]
+
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_euhu1"]
+
+[resource]
+script = ExtResource("1_euhu1")
+name = "Vilggax"
+rarity = 0
+gold_cost = 1
+tier = 1
+pool_count = 5
+skin_coordinates = Vector2i(2, 4)
+metadata/_custom_type_script = "uid://chxgtcdge7max"

@@ -15,6 +15,7 @@ font_color = Color(1, 1, 1, 0.705882)
 shadow_color = Color(1, 1, 1, 0.117647)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j0lwh"]
+resource_local_to_scene = true
 bg_color = Color(0.128474, 0.469335, 0.37565, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_hd16a"]
@@ -35,6 +36,7 @@ border_width_bottom = 2
 border_color = Color(0.129412, 0.470588, 0.376471, 1)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_iwo3f"]
+resource_local_to_scene = true
 atlas = ExtResource("4_f1w4f")
 region = Rect2(128, 128, 32, 32)
 

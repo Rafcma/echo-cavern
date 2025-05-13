@@ -8,5 +8,6 @@ name = "Dredmour"
 rarity = 0
 gold_cost = 1
 tier = 1
+pool_count = 5
 skin_coordinates = Vector2i(4, 4)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

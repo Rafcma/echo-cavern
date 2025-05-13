@@ -4,9 +4,10 @@
 
 [resource]
 script = ExtResource("1_odykb")
-name = "Dredmour"
+name = "Salazar"
 rarity = 2
-gold_cost = 4
-tier = 2
+gold_cost = 3
+tier = 1
+pool_count = 5
 skin_coordinates = Vector2i(3, 3)
 metadata/_custom_type_script = "uid://chxgtcdge7max"
