@@ -1,6 +1,9 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://cy7pcfn8t2h1p"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://cy7pcfn8t2h1p"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_gvy76"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_0scxr"]
+[ext_resource type="Resource" uid="uid://bdss4haa0udug" path="res://data/traits/demon.tres" id="3_gvcpy"]
+[ext_resource type="Resource" uid="uid://dwjyhpfgvcklv" path="res://data/traits/ranger.tres" id="4_gvcpy"]
 
 [resource]
 script = ExtResource("1_gvy76")
@@ -8,6 +11,7 @@ name = "Anarok"
 rarity = 1
 gold_cost = 2
 tier = 1
+traits = Array[ExtResource("2_0scxr")]([ExtResource("3_gvcpy"), ExtResource("4_gvcpy")])
 pool_count = 5
 skin_coordinates = Vector2i(0, 1)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

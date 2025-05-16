@@ -1,6 +1,8 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://byemf2704oc25"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3 uid="uid://byemf2704oc25"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_euhu1"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_6r6rd"]
+[ext_resource type="Resource" uid="uid://bdss4haa0udug" path="res://data/traits/demon.tres" id="3_m7p8n"]
 
 [resource]
 script = ExtResource("1_euhu1")
@@ -8,6 +10,7 @@ name = "Vilggax"
 rarity = 0
 gold_cost = 1
 tier = 1
+traits = Array[ExtResource("2_6r6rd")]([ExtResource("3_m7p8n")])
 pool_count = 5
 skin_coordinates = Vector2i(2, 4)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

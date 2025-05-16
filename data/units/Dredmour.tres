@@ -1,6 +1,8 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://dj1s8jjcb1t2u"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3 uid="uid://dj1s8jjcb1t2u"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_xf0u6"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_k6soo"]
+[ext_resource type="Resource" uid="uid://beshg0yl0q71o" path="res://data/traits/tank.tres" id="3_k6soo"]
 
 [resource]
 script = ExtResource("1_xf0u6")
@@ -8,6 +10,7 @@ name = "Dredmour"
 rarity = 0
 gold_cost = 1
 tier = 1
+traits = Array[ExtResource("2_k6soo")]([ExtResource("3_k6soo")])
 pool_count = 5
 skin_coordinates = Vector2i(4, 4)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=4 uid="uid://bo6uqxhepmtw8"]
+[gd_scene load_steps=18 format=4 uid="uid://bo6uqxhepmtw8"]
 
 [ext_resource type="Script" uid="uid://dsa6aietx6efa" path="res://Script/arena.gd" id="1_6o3nl"]
 [ext_resource type="TileSet" uid="uid://d3umwuq1jm8g4" path="res://Scenes/Arena/tileset.tres" id="1_b8w6q"]
@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://7odo4ui55xc" path="res://Scenes/Portal/sell_portal.tscn" id="12_nmnh2"]
 [ext_resource type="Resource" uid="uid://cqvupu5lv1vrp" path="res://data/player/player_stats.tres" id="13_vgng5"]
 [ext_resource type="PackedScene" uid="uid://dtf34ld66ukmp" path="res://Scenes/Shop/shop.tscn" id="14_87vak"]
+[ext_resource type="PackedScene" uid="uid://bl4u6r6cbpm4c" path="res://Scenes/Traits/traits.tscn" id="14_vgng5"]
 [ext_resource type="Script" uid="uid://b2ixwuxr2ye5" path="res://components/unit_combiner.gd" id="15_wbi20"]
 
 [sub_resource type="Curve" id="Curve_6o3nl"]
@@ -157,4 +158,7 @@ offset_right = -43.0
 offset_bottom = 29.0
 grow_horizontal = 2
 player_stats = ExtResource("13_vgng5")
+arena_grid = NodePath("../../GameArea/ArenaUnitGrid")
+
+[node name="Traits" parent="UI" node_paths=PackedStringArray("arena_grid") instance=ExtResource("14_vgng5")]
 arena_grid = NodePath("../../GameArea/ArenaUnitGrid")

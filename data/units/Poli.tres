@@ -1,6 +1,9 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://dvfqwaoqdv8m6"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://dvfqwaoqdv8m6"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_76oqg"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_h5l2v"]
+[ext_resource type="Resource" uid="uid://o30wnm15mttn" path="res://data/traits/viking.tres" id="3_ebwlp"]
+[ext_resource type="Resource" uid="uid://bon7ps5yc5idj" path="res://data/traits/duelist.tres" id="4_a76um"]
 
 [resource]
 script = ExtResource("1_76oqg")
@@ -8,6 +11,7 @@ name = "Poli"
 rarity = 1
 gold_cost = 2
 tier = 1
+traits = Array[ExtResource("2_h5l2v")]([ExtResource("3_ebwlp"), ExtResource("4_a76um")])
 pool_count = 5
 skin_coordinates = Vector2i(2, 1)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

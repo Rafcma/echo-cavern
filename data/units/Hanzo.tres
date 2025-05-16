@@ -1,6 +1,9 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://chrr5mtmc81yn"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://chrr5mtmc81yn"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_c36mw"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_wa0r5"]
+[ext_resource type="Resource" uid="uid://dbogkvqwytoc5" path="res://data/traits/human.tres" id="3_cl537"]
+[ext_resource type="Resource" uid="uid://bon7ps5yc5idj" path="res://data/traits/duelist.tres" id="4_xhmjc"]
 
 [resource]
 script = ExtResource("1_c36mw")
@@ -8,6 +11,7 @@ name = "Hanzo"
 rarity = 2
 gold_cost = 3
 tier = 1
+traits = Array[ExtResource("2_wa0r5")]([ExtResource("3_cl537"), ExtResource("4_xhmjc")])
 pool_count = 5
 skin_coordinates = Vector2i(4, 2)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

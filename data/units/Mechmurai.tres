@@ -1,6 +1,9 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://yemsyt0hxy0v"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://yemsyt0hxy0v"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_lvb48"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_aaxii"]
+[ext_resource type="Resource" uid="uid://beshg0yl0q71o" path="res://data/traits/tank.tres" id="3_wtygc"]
+[ext_resource type="Resource" uid="uid://bon7ps5yc5idj" path="res://data/traits/duelist.tres" id="4_wtygc"]
 
 [resource]
 script = ExtResource("1_lvb48")
@@ -8,6 +11,7 @@ name = "Mechmurai"
 rarity = 2
 gold_cost = 3
 tier = 1
+traits = Array[ExtResource("2_aaxii")]([ExtResource("3_wtygc"), ExtResource("4_wtygc")])
 pool_count = 5
 skin_coordinates = Vector2i(1, 1)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

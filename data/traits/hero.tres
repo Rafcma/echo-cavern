@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Trait" load_steps=3 format=3 uid="uid://1idhw00nbc0i"]
+
+[ext_resource type="Texture2D" uid="uid://c32cyuudt3x6x" path="res://assets/sprites/traits/noble.png" id="1_20ypx"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_0np6u"]
+
+[resource]
+script = ExtResource("2_0np6u")
+name = "Hero"
+icon = ExtResource("1_20ypx")
+description = "Heroes"
+levels = 2
+unit_requirements = Array[int]([2, 5])
+unit_modifiers = Array[PackedScene]([null, null])
+metadata/_custom_type_script = "uid://bge2asgewfbs7"

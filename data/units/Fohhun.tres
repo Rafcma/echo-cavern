@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3 uid="uid://3s0gpu1yro3"]
+
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_o3147"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_cjulx"]
+[ext_resource type="Resource" uid="uid://dbogkvqwytoc5" path="res://data/traits/human.tres" id="3_mytil"]
+
+[resource]
+script = ExtResource("1_o3147")
+name = "Fohhun"
+rarity = 1
+gold_cost = 2
+tier = 1
+traits = Array[ExtResource("2_cjulx")]([ExtResource("3_mytil")])
+pool_count = 5
+skin_coordinates = Vector2i(3, 0)
+metadata/_custom_type_script = "uid://chxgtcdge7max"

@@ -1,6 +1,9 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://byx5yw1a47apl"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://byx5yw1a47apl"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_fd6el"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_2l545"]
+[ext_resource type="Resource" uid="uid://cfb0ybn0w8v5n" path="res://data/traits/elf.tres" id="3_leqjx"]
+[ext_resource type="Resource" uid="uid://tjbore23klo4" path="res://data/traits/wizard.tres" id="4_yg1yf"]
 
 [resource]
 script = ExtResource("1_fd6el")
@@ -8,6 +11,7 @@ name = "Kewme"
 rarity = 3
 gold_cost = 4
 tier = 1
+traits = Array[ExtResource("2_2l545")]([ExtResource("3_leqjx"), ExtResource("4_yg1yf")])
 pool_count = 5
 skin_coordinates = Vector2i(2, 3)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

@@ -1,6 +1,8 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://d25n4v4gbvcct"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=4 format=3 uid="uid://d25n4v4gbvcct"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_7m0p8"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_6pycq"]
+[ext_resource type="Resource" uid="uid://1idhw00nbc0i" path="res://data/traits/hero.tres" id="3_t1bpe"]
 
 [resource]
 script = ExtResource("1_7m0p8")
@@ -8,6 +10,7 @@ name = "Lugh"
 rarity = 0
 gold_cost = 1
 tier = 1
+traits = Array[ExtResource("2_6pycq")]([ExtResource("3_t1bpe")])
 pool_count = 5
 skin_coordinates = Vector2i(1, 0)
 metadata/_custom_type_script = "uid://chxgtcdge7max"

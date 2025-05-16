@@ -1,6 +1,9 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://obsotc8qe6yf"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://obsotc8qe6yf"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_gkttc"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_d21hg"]
+[ext_resource type="Resource" uid="uid://dwjyhpfgvcklv" path="res://data/traits/ranger.tres" id="3_d21hg"]
+[ext_resource type="Resource" uid="uid://cfb0ybn0w8v5n" path="res://data/traits/elf.tres" id="4_ct5yc"]
 
 [resource]
 script = ExtResource("1_gkttc")
@@ -8,6 +11,7 @@ name = "Aiijar"
 rarity = 0
 gold_cost = 1
 tier = 1
+traits = Array[ExtResource("2_d21hg")]([ExtResource("4_ct5yc"), ExtResource("3_d21hg")])
 pool_count = 5
 skin_coordinates = Vector2i(2, 0)
 metadata/_custom_type_script = "uid://chxgtcdge7max"
