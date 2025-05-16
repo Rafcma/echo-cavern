@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://cgev444boucsh"]
+
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_b12qh"]
+
+[resource]
+script = ExtResource("1_b12qh")
+name = "Goghor"
+rarity = 1
+gold_cost = 2
+tier = 1
+pool_count = 5
+skin_coordinates = Vector2i(4, 3)
+metadata/_custom_type_script = "uid://chxgtcdge7max"

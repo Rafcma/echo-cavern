@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=2 format=3 uid="uid://d25n4v4gbvcct"]
+
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_7m0p8"]
+
+[resource]
+script = ExtResource("1_7m0p8")
+name = "Lugh"
+rarity = 0
+gold_cost = 1
+tier = 1
+pool_count = 5
+skin_coordinates = Vector2i(1, 0)
+metadata/_custom_type_script = "uid://chxgtcdge7max"

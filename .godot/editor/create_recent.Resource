@@ -1,3 +1,4 @@
+Trait
 UnitPool
 Resource
 UnitStats

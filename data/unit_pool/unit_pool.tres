@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="UnitPool" load_steps=12 format=3 uid="uid://07o77348c2pe"]
+[gd_resource type="Resource" script_class="UnitPool" load_steps=17 format=3 uid="uid://07o77348c2pe"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_mc54o"]
 [ext_resource type="Resource" uid="uid://dj1s8jjcb1t2u" path="res://data/units/Dredmour.tres" id="2_l4vv1"]
@@ -11,8 +11,13 @@
 [ext_resource type="Resource" uid="uid://cy7pcfn8t2h1p" path="res://data/units/Anarok.tres" id="8_d3pjm"]
 [ext_resource type="Resource" uid="uid://yemsyt0hxy0v" path="res://data/units/Mechmurai.tres" id="9_8q13i"]
 [ext_resource type="Resource" uid="uid://byx5yw1a47apl" path="res://data/units/Kewme.tres" id="10_na3a7"]
+[ext_resource type="Resource" uid="uid://bqu71mhkdogxm" path="res://data/units/Viiktoor.tres" id="11_haqyt"]
+[ext_resource type="Resource" uid="uid://d25n4v4gbvcct" path="res://data/units/Lugh.tres" id="12_xmolm"]
+[ext_resource type="Resource" uid="uid://cw6lqkjcyn0me" path="res://data/units/Hellfire.tres" id="13_hy4dy"]
+[ext_resource type="Resource" uid="uid://cgev444boucsh" path="res://data/units/Goghor.tres" id="14_e2h7o"]
+[ext_resource type="Resource" uid="uid://obsotc8qe6yf" path="res://data/units/Aiijar.tres" id="15_r11hk"]
 
 [resource]
 script = ExtResource("2_qbk8p")
-available_units = Array[ExtResource("1_mc54o")]([ExtResource("2_l4vv1"), ExtResource("3_2sl0h"), ExtResource("4_pq0gh"), ExtResource("5_22rhc"), ExtResource("6_2sl0h"), ExtResource("7_hj02m"), ExtResource("8_d3pjm"), ExtResource("9_8q13i"), ExtResource("10_na3a7")])
+available_units = Array[ExtResource("1_mc54o")]([ExtResource("2_l4vv1"), ExtResource("3_2sl0h"), ExtResource("4_pq0gh"), ExtResource("5_22rhc"), ExtResource("6_2sl0h"), ExtResource("7_hj02m"), ExtResource("8_d3pjm"), ExtResource("9_8q13i"), ExtResource("10_na3a7"), ExtResource("11_haqyt"), ExtResource("12_xmolm"), ExtResource("13_hy4dy"), ExtResource("14_e2h7o"), ExtResource("15_r11hk")])
 metadata/_custom_type_script = "uid://jtflbj0iq3b8"

@@ -1,0 +1,41 @@
+[gd_scene load_steps=5 format=3 uid="uid://cxlrufq7oglsj"]
+
+[ext_resource type="FontFile" uid="uid://wqfms7k4ykv2" path="res://assets/font/abaddon_bold.ttf" id="1_bqnbh"]
+[ext_resource type="Script" uid="uid://swqujiee082x" path="res://Scenes/TeamSizeUI/team_size_ui.gd" id="1_q31t7"]
+[ext_resource type="Texture2D" uid="uid://ckect222m1bin" path="res://assets/sprites/warning.png" id="2_q31t7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_00k18"]
+font = ExtResource("1_bqnbh")
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 0.862745)
+
+[node name="TeamSizeUI" type="PanelContainer"]
+offset_right = 46.0
+offset_bottom = 27.0
+script = ExtResource("1_q31t7")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="UnitCounter" type="Label" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "10/10"
+label_settings = SubResource("LabelSettings_00k18")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TooManyUnitsIcon" type="TextureRect" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture = ExtResource("2_q31t7")
+stretch_mode = 5
