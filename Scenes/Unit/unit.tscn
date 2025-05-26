@@ -1,43 +1,24 @@
-[gd_scene load_steps=15 format=3 uid="uid://dp3vb271t5osr"]
+[gd_scene load_steps=14 format=3 uid="uid://dp3vb271t5osr"]
 
 [ext_resource type="Script" uid="uid://br7xkva3gvoei" path="res://Script/unit.gd" id="1_15sed"]
 [ext_resource type="Texture2D" uid="uid://bjgvjtpm1bg8j" path="res://assets/sprites/rogues-outline.png" id="1_hgpyh"]
-[ext_resource type="Resource" uid="uid://dj1s8jjcb1t2u" path="res://data/units/Dredmour.tres" id="2_ladk0"]
+[ext_resource type="Resource" uid="uid://3s0gpu1yro3" path="res://data/units/Fohhun.tres" id="2_y2hb5"]
 [ext_resource type="Material" uid="uid://bb8m5fhpi4wqn" path="res://assets/shaders/2d_outline_shader.tres" id="3_jbdwb"]
 [ext_resource type="Script" uid="uid://dud5b2ur7bf8q" path="res://components/drag_and_drop.gd" id="4_iuf4a"]
 [ext_resource type="PackedScene" uid="uid://cjvd8trw33t3r" path="res://Scenes/TierIcon/tier_icon.tscn" id="5_2itl1"]
 [ext_resource type="Script" uid="uid://b4vnem6vhe71b" path="res://components/velocity_based_rotation.gd" id="5_ulevp"]
+[ext_resource type="Script" uid="uid://bpfvys3yg0516" path="res://components/packed_sprite2d.gd" id="5_y2hb5"]
+[ext_resource type="PackedScene" uid="uid://bs5kfqu2dsqa0" path="res://Scenes/HealthBar/health_bar.tscn" id="6_5vvm1"]
+[ext_resource type="PackedScene" uid="uid://bsl0vdsn76w7a" path="res://Scenes/ManaBar/mana_bar.tscn" id="7_0merg"]
 [ext_resource type="Script" uid="uid://b7bl3nun7j84k" path="res://components/outline_highlighter.gd" id="7_kakeo"]
-[ext_resource type="Script" uid="uid://dp4u5babcr1h7" path="res://components/unit_animations.gd" id="9_uodik"]
+[ext_resource type="Script" uid="uid://dp4u5babcr1h7" path="res://custom nodes/unit_animations.gd" id="9_uodik"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgpyh"]
 size = Vector2(36, 36)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hgpyh"]
-bg_color = Color(0.17, 0.0476, 0.12512, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_15sed"]
-bg_color = Color(0.427, 0.7, 0.4634, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-border_color = Color(0.168627, 0.0470588, 0.12549, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ladk0"]
-bg_color = Color(0.168627, 0.0470588, 0.12549, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iuf4a"]
-bg_color = Color(0.427, 0.61355, 0.7, 1)
-border_width_left = 1
-border_width_top = 1
-border_width_right = 1
-border_width_bottom = 1
-border_color = Color(0.168627, 0.0470588, 0.12549, 1)
-
 [node name="Unit" type="Area2D" groups=["units"]]
 script = ExtResource("1_15sed")
-stats = ExtResource("2_ladk0")
+stats = ExtResource("2_y2hb5")
 metadata/_edit_group_ = true
 
 [node name="Visuals" type="CanvasGroup" parent="."]
@@ -47,38 +28,25 @@ material = ExtResource("3_jbdwb")
 position = Vector2(16, 8)
 texture = ExtResource("1_hgpyh")
 region_enabled = true
-region_rect = Rect2(128, 128, 32, 32)
+region_rect = Rect2(96, 0, 32, 32)
+script = ExtResource("5_y2hb5")
+coordinates = Vector2i(3, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(16, 8)
 shape = SubResource("RectangleShape2D_hgpyh")
 
-[node name="HealthBar" type="ProgressBar" parent="."]
-offset_left = 1.0
-offset_top = -15.0
-offset_right = 31.0
-offset_bottom = -11.0
-theme_override_styles/background = SubResource("StyleBoxFlat_hgpyh")
-theme_override_styles/fill = SubResource("StyleBoxFlat_15sed")
-value = 50.0
-show_percentage = false
+[node name="HealthBar" parent="." instance=ExtResource("6_5vvm1")]
 
-[node name="ManaBar" type="ProgressBar" parent="."]
-offset_left = 2.0
-offset_top = -12.0
-offset_right = 30.0
-offset_bottom = -9.0
-theme_override_styles/background = SubResource("StyleBoxFlat_ladk0")
-theme_override_styles/fill = SubResource("StyleBoxFlat_iuf4a")
-value = 50.0
-show_percentage = false
+[node name="ManaBar" parent="." instance=ExtResource("7_0merg")]
 
 [node name="TierIcon" parent="." instance=ExtResource("5_2itl1")]
+z_index = 1
 offset_left = 1.0
 offset_top = -8.0
 offset_right = 11.0
 offset_bottom = 2.0
-stats = ExtResource("2_ladk0")
+stats = ExtResource("2_y2hb5")
 
 [node name="DragAndDrop" type="Node" parent="." node_paths=PackedStringArray("target")]
 script = ExtResource("4_iuf4a")

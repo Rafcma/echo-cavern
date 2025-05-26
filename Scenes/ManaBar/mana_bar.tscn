@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://bsl0vdsn76w7a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ladk0"]
+bg_color = Color(0.168627, 0.0470588, 0.12549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iuf4a"]
+bg_color = Color(0.427, 0.61355, 0.7, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.168627, 0.0470588, 0.12549, 1)
+
+[node name="ManaBar" type="ProgressBar"]
+z_index = 1
+offset_left = 2.0
+offset_top = -12.0
+offset_right = 30.0
+offset_bottom = -9.0
+theme_override_styles/background = SubResource("StyleBoxFlat_ladk0")
+theme_override_styles/fill = SubResource("StyleBoxFlat_iuf4a")
+value = 50.0
+show_percentage = false

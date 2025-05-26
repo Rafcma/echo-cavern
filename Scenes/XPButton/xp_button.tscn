@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://b03275xde8apg"]
+[gd_scene load_steps=11 format=3 uid="uid://b03275xde8apg"]
 
 [ext_resource type="StyleBox" uid="uid://5qdjlavnhcfk" path="res://assets/theme/shop_button_hover.tres" id="1_simbo"]
 [ext_resource type="StyleBox" uid="uid://mgcn15cjl08u" path="res://assets/theme/shop_button_pressed.tres" id="2_vtfk2"]
@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://ty8hg3wadqf1" path="res://Scenes/XPButton/xp_button.gd" id="4_vtfk2"]
 [ext_resource type="Texture2D" uid="uid://uprkqdmiyl7r" path="res://assets/sprites/coin.png" id="5_m7sp0"]
 [ext_resource type="Resource" uid="uid://cqvupu5lv1vrp" path="res://data/player/player_stats.tres" id="5_xcgcg"]
+[ext_resource type="AudioStream" uid="uid://q4db8jmbfdk7" path="res://assets/sfx/xp_buy.ogg" id="6_0jh40"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xcgcg"]
 
@@ -25,6 +26,7 @@ theme_override_styles/pressed = ExtResource("2_vtfk2")
 theme_override_styles/normal = ExtResource("3_xcgcg")
 script = ExtResource("4_vtfk2")
 player_stats = ExtResource("5_xcgcg")
+xp_sound = ExtResource("6_0jh40")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
 layout_mode = 1

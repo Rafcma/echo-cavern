@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3 uid="uid://bl4u6r6cbpm4c"]
+[gd_scene load_steps=4 format=3 uid="uid://bl4u6r6cbpm4c"]
 
 [ext_resource type="PackedScene" uid="uid://daqyst7ln667n" path="res://Scenes/Trait_UI/trait_ui.tscn" id="1_ju5f3"]
 [ext_resource type="Script" uid="uid://cbcjlmy2icurl" path="res://Scenes/Traits/traits.gd" id="1_n1fva"]
+[ext_resource type="Script" path="res://components/scene_spawner.gd" id="3_0odh6"]
 
 [node name="Traits" type="Control"]
 layout_mode = 3
@@ -30,3 +31,7 @@ layout_mode = 2
 
 [node name="TraitUI5" parent="TraitsContainer" instance=ExtResource("1_ju5f3")]
 layout_mode = 2
+
+[node name="SceneSpawner" type="Node" parent="."]
+script = ExtResource("3_0odh6")
+scene = ExtResource("1_ju5f3")

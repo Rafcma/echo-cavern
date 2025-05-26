@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://c85fnfq24dbsn"]
+[gd_scene load_steps=12 format=3 uid="uid://c85fnfq24dbsn"]
 
 [ext_resource type="StyleBox" uid="uid://5qdjlavnhcfk" path="res://assets/theme/shop_button_hover.tres" id="1_x6kux"]
 [ext_resource type="StyleBox" uid="uid://mgcn15cjl08u" path="res://assets/theme/shop_button_pressed.tres" id="2_tukb8"]
@@ -8,6 +8,7 @@
 [ext_resource type="Resource" uid="uid://cqvupu5lv1vrp" path="res://data/player/player_stats.tres" id="5_2v3yi"]
 [ext_resource type="Texture2D" uid="uid://uprkqdmiyl7r" path="res://assets/sprites/coin.png" id="5_x5lct"]
 [ext_resource type="Texture2D" uid="uid://b8ht5o2amn6iw" path="res://assets/sprites/refresh.png" id="6_ar2eh"]
+[ext_resource type="AudioStream" uid="uid://cjrjne6mkcml3" path="res://assets/sfx/reroll.ogg" id="6_s588p"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7n5wu"]
 
@@ -26,6 +27,7 @@ theme_override_styles/pressed = ExtResource("2_tukb8")
 theme_override_styles/normal = ExtResource("3_2v3yi")
 script = ExtResource("4_tukb8")
 player_stats = ExtResource("5_2v3yi")
+reroll_sound = ExtResource("6_s588p")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
 layout_mode = 1

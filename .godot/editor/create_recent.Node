@@ -1,3 +1,6 @@
+SceneSpawner
+AudioStreamPlayer
+Node
 VBoxContainer
 Label
 MarginContainer
@@ -9,6 +12,3 @@ Timer
 UnitCombiner
 UnitAnimations
 CanvasLayer
-Button
-ProgressBar
-Panel

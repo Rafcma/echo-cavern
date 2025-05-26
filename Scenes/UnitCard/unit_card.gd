@@ -7,6 +7,7 @@ const HOVER_BORDER_COLOR := Color("d5b7fd64")
 
 @export var player_stats: PlayerStats
 @export var unit_stats: UnitStats : set = _set_unit_stats
+@export var buy_sound: AudioStream
 
 @onready var traits: Label = %Traits
 @onready var bottom: Panel = %Bottom
@@ -30,6 +31,7 @@ func _set_unit_stats(value: UnitStats) -> void:
 	
 	if not is_node_ready():
 		await ready
+	
 	
 	if not unit_stats:
 		empty_place_holder.show()
@@ -66,6 +68,7 @@ func _on_pressed() -> void:
 	empty_place_holder.show()
 	player_stats.gold -= unit_stats.gold_cost
 	unit_bought.emit(unit_stats)
+	SfxPlayer.play(buy_sound)
 
 func _on_mouse_entered() -> void:
 	if not disabled:
