@@ -1,6 +1,8 @@
 class_name PlayerStats
 extends Resource
 
+const MAX_LEVEL := 10
+
 const XP_REQUIREMENTS := {
 	1: 0,
 	2: 2,
@@ -42,6 +44,7 @@ const ROLL_CHANCES := {
 @export_range(0, 99) var xp: int : set = _set_xp
 @export_range(1, 10) var level: int : set = _set_level
 
+# define o indice do array de raridade de acordo cm o nivel do player
 func get_random_rarity_for_level() -> UnitStats.Rarity:
 	var rng = RandomNumberGenerator.new()
 	var array: Array = ROLL_RARITIES[level]

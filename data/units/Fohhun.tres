@@ -13,4 +13,5 @@ tier = 1
 traits = Array[ExtResource("2_cjulx")]([ExtResource("3_mytil")])
 pool_count = 5
 skin_coordinates = Vector2i(3, 0)
+team = 0
 metadata/_custom_type_script = "uid://chxgtcdge7max"

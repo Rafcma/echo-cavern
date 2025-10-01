@@ -1,10 +1,8 @@
-res://default_bus_layout.tres
 res://Scenes/Arena/arena.tscn
+res://Scenes/Arena/tileset.tres
+res://assets/shaders/2d_outline_shader.tres
 res://data/traits/tank.tres
 res://data/units/Dredmour.tres
-res://assets/shaders/2d_outline_shader.tres
-res://data/player/player_stats.tres
-res://Scenes/Arena/tileset.tres
 res://data/traits/human.tres
 res://data/traits/duelist.tres
 res://data/units/Hanzo.tres
@@ -26,31 +24,14 @@ res://data/units/Lugh.tres
 res://data/units/Hellfire.tres
 res://data/units/Goghor.tres
 res://data/units/Aiijar.tres
-res://data/unit_pool/unit_pool.tres
-res://Scenes/AudioPlayer/audio_player.gd
-res://Scenes/AudioPlayer/sfx_player.tscn
-res://Scenes/Traits/traits.tscn
-res://Scenes/Trait_UI/trait_ui.tscn
-res://Scenes/Portal/sell_portal.tscn
-res://Scenes/RerollButton/reroll_button.tscn
-res://Scenes/RerollButton/reroll_button.gd
-res://Scenes/UnitCard/unit_card.tscn
-res://Scenes/UnitCard/unit_card.gd
-res://components/unit_combiner.gd
-res://Scenes/Portal/sell_portal.gd
-res://Scenes/XPButton/xp_button.tscn
-res://Scenes/XPButton/xp_button.gd
-res://components/unit_mover.gd
-res://Script/arena.gd
-res://Scenes/Shop/shop.tscn
-res://Scenes/XP_Tracker/xp_tracker.tscn
-res://Scenes/Unit/unit.tscn
-res://custom nodes/unit_spawner.gd
-res://Scenes/Shop/shop.gd
-res://Scenes/Traits/traits.gd
-res://Scenes/TierIcon/tier_icon.gd
-res://components/packed_sprite2d.gd
-res://Script/unit.gd
-res://Scenes/HealthBar/health_bar.tscn
-res://Scenes/ManaBar/mana_bar.tscn
 res://data/units/Fohhun.tres
+res://data/units/Athnan.tres
+res://data/unit_pool/unit_pool.tres
+res://data/player/player_stats.tres
+res://custom nodes/battle_handler.gd
+res://Scenes/Portal/sell_portal.tscn
+res://Scenes/BattleUnit/battle_unit.tscn
+res://Scenes/Unit/unit.tscn
+res://Scenes/Shop/shop.tscn
+res://Scenes/StartBattleButton/start_battle_button.tscn
+res://custom nodes/unit_grid.gd

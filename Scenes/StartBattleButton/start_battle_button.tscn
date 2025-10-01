@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://c1bks4m4onwoa"]
+
+[ext_resource type="Script" uid="uid://jhkrcses5lph" path="res://Scenes/StartBattleButton/start_battle_button.gd" id="1_8n3j1"]
+[ext_resource type="Texture2D" uid="uid://defe0j2c4ma3c" path="res://assets/sprites/mine-start.png" id="1_kc3cj"]
+
+[node name="StartBattleButton" type="Button"]
+self_modulate = Color(0.956721, 0.622855, 1, 1)
+custom_minimum_size = Vector2(32, 24)
+offset_right = 8.0
+offset_bottom = 8.0
+focus_mode = 0
+script = ExtResource("1_8n3j1")
+
+[node name="Icon" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_kc3cj")
+expand_mode = 1
+stretch_mode = 3

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=3 format=3 uid="uid://dmy3susnhv0fb"]
+
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_ryim6"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_tuo14"]
+
+[resource]
+script = ExtResource("1_ryim6")
+name = ""
+rarity = 0
+gold_cost = 1
+tier = 1
+traits = Array[ExtResource("2_tuo14")]([])
+pool_count = 5
+skin_coordinates = Vector2i(0, 0)
+team = 1
+metadata/_custom_type_script = "uid://chxgtcdge7max"

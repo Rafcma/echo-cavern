@@ -27,6 +27,7 @@ material = ExtResource("3_jbdwb")
 [node name="Skin" type="Sprite2D" parent="Visuals"]
 position = Vector2(16, 8)
 texture = ExtResource("1_hgpyh")
+flip_h = true
 region_enabled = true
 region_rect = Rect2(96, 0, 32, 32)
 script = ExtResource("5_y2hb5")
@@ -37,6 +38,7 @@ position = Vector2(16, 8)
 shape = SubResource("RectangleShape2D_hgpyh")
 
 [node name="HealthBar" parent="." instance=ExtResource("6_5vvm1")]
+value = 100.0
 
 [node name="ManaBar" parent="." instance=ExtResource("7_0merg")]
 

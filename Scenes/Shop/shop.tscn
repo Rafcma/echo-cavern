@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b03275xde8apg" path="res://Scenes/XPButton/xp_button.tscn" id="3_fobo1"]
 [ext_resource type="PackedScene" uid="uid://c85fnfq24dbsn" path="res://Scenes/RerollButton/reroll_button.tscn" id="4_oqg8q"]
 [ext_resource type="PackedScene" uid="uid://xubn8n5ej7wc" path="res://Scenes/XP_Tracker/xp_tracker.tscn" id="5_kcc5r"]
-[ext_resource type="Script" path="res://components/scene_spawner.gd" id="9_kcc5r"]
+[ext_resource type="Script" uid="uid://br017kbxir65y" path="res://components/scene_spawner.gd" id="9_kcc5r"]
 
 [node name="Shop" type="VBoxContainer"]
 anchors_preset = 1

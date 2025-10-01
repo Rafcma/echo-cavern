@@ -2,12 +2,20 @@ class_name UnitStats
 extends Resource
 
 enum Rarity {COMMON, UNCOMMON, RARE, LEGENDARY}
+enum Team {PLAYER, ENEMY}
 
+#Define as cores dos cards
 const RARITY_COLORS := {
 	Rarity.COMMON: Color("0a2f1c"),
 	Rarity.UNCOMMON: Color("112e45"),
 	Rarity.RARE: Color("55043d"),
 	Rarity.LEGENDARY: Color("5a3a01"),
+}
+
+#Define sprite sheet a ser usado para cordenadas
+const TEAM_SPRITESHEET := {
+	Team.PLAYER: preload("res://assets/sprites/rogues-outline.png"),
+	Team.ENEMY: preload("res://assets/sprites/monsters.png")
 }
 
 @export var name: String
@@ -22,6 +30,10 @@ const RARITY_COLORS := {
 
 @export_category("Visuals")
 @export var skin_coordinates: Vector2i
+
+@export_category("Battle")
+@export var team: Team
+
 
 func get_combined_unit_count() -> int:
 	return 3 ** (tier-1)

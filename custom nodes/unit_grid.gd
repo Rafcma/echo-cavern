@@ -12,12 +12,6 @@ func _ready() -> void:
 		for j in size.y:
 			units[Vector2i(i, j)] = null
 
-func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_accept"):
-		print(units)
-		print("------")
-		print(get_all_units())
-
 func add_unit(tile: Vector2i, unit: Node) -> void:
 	units[tile] = unit
 	unit.tree_exited.connect(_on_unit_tree_exited.bind(unit, tile))
@@ -56,7 +50,16 @@ func get_all_units() -> Array[Unit]:
 	
 	return unit_array
 
-func _on_unit_tree_exited(unit: Unit, tile: Vector2i) -> void:
+func get_all_occupied_tiles() -> Array[Vector2i]:
+	var tile_array: Array[Vector2i] = []
+	
+	for tile: Vector2i in units.keys():
+		if units[tile]:
+			tile_array.append(tile)
+	
+	return tile_array
+
+func _on_unit_tree_exited(unit: Node, tile: Vector2i) -> void:
 	if unit.is_queued_for_deletion():
 		units[tile] = null
 		unit_grid_changed.emit()

@@ -13,7 +13,7 @@ var offset := Vector2.ZERO
 var dragging := false
 
 func _ready() -> void:
-	assert(target, "Sem alvos para o componente DragAndDrop!")
+	assert(target, "Sem alvos para o componente DragAndDrop")
 	target.input_event.connect(_on_target_input_event.unbind(1))
 
 
@@ -32,11 +32,13 @@ func _end_dragging() -> void:
 	target.remove_from_group("dragging")
 	target.z_index = 0
 
-
+# se não tiver posicao pra colocar emite o sinal da posicao inicial
 func _cancel_dragging() -> void:
 	_end_dragging()
 	drag_canceled.emit(starting_position)
 
+# define a posicao inicial
+# traz pra frente o personagem sendo caarregado
 func _start_dragging() -> void:
 	dragging = true
 	starting_position = target.global_position
