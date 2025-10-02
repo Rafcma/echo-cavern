@@ -1,3 +1,4 @@
+res://custom nodes
 res://Scenes/StartBattleButton
 res://data/enemy_units
 res://Scenes/BattleUnit
@@ -19,4 +20,3 @@ res://Scenes/GoldDisplay
 res://Scenes/Shop
 res://assets/theme
 res://Scenes/Portal
-res://data/player

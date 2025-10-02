@@ -28,10 +28,11 @@ res://data/units/Fohhun.tres
 res://data/units/Athnan.tres
 res://data/unit_pool/unit_pool.tres
 res://data/player/player_stats.tres
-res://custom nodes/battle_handler.gd
+res://Script/arena.gd
+res://custom nodes/unit_navigation.gd
 res://Scenes/Portal/sell_portal.tscn
 res://Scenes/BattleUnit/battle_unit.tscn
 res://Scenes/Unit/unit.tscn
 res://Scenes/Shop/shop.tscn
 res://Scenes/StartBattleButton/start_battle_button.tscn
-res://custom nodes/unit_grid.gd
+res://custom nodes/unit_navigation_debug.gd

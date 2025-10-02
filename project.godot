@@ -19,6 +19,7 @@ config/icon="uid://dvf5k5g38vc75"
 
 MusicPlayer="*res://Scenes/AudioPlayer/music_player.tscn"
 SfxPlayer="*res://Scenes/AudioPlayer/sfx_player.tscn"
+UnitNavigation="*res://custom nodes/unit_navigation.gd"
 
 [display]
 

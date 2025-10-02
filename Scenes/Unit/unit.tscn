@@ -27,7 +27,6 @@ material = ExtResource("3_jbdwb")
 [node name="Skin" type="Sprite2D" parent="Visuals"]
 position = Vector2(16, 8)
 texture = ExtResource("1_hgpyh")
-flip_h = true
 region_enabled = true
 region_rect = Rect2(96, 0, 32, 32)
 script = ExtResource("5_y2hb5")
