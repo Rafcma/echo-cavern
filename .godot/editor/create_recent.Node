@@ -1,3 +1,6 @@
+Label
+UnitAI
+FiniteStateMachine
 UnitNavigationDebug
 SceneSpawner
 BattleHandler
@@ -9,7 +12,3 @@ CollisionShape2D
 Area2D
 AudioStreamPlayer
 Node
-VBoxContainer
-Label
-MarginContainer
-RichTextLabel

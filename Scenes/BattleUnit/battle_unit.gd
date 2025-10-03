@@ -7,6 +7,7 @@ extends Area2D
 @onready var health_bar: ProgressBar = $HealthBar
 @onready var mana_bar: ProgressBar = $ManaBar
 @onready var tier_icon: TierIcon = $TierIcon
+@onready var unit_ai: UnitAI = $UnitAI
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 func set_stats(value: UnitStats) -> void:
@@ -20,6 +21,6 @@ func set_stats(value: UnitStats) -> void:
 	
 	skin.texture = UnitStats.TEAM_SPRITESHEET[stats.team]
 	skin.coordinates = stats.skin_coordinates
-	skin.flip_h = stats.team == stats.Team.PLAYER
+	#skin.flip_h = stats.team == stats.Team.PLAYER
 	tier_icon.stats = stats
 	

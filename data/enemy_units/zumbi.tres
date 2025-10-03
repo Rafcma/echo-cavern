@@ -5,7 +5,7 @@
 
 [resource]
 script = ExtResource("1_ryim6")
-name = ""
+name = "zumbi"
 rarity = 0
 gold_cost = 1
 tier = 1

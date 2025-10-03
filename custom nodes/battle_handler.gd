@@ -24,9 +24,22 @@ signal enemy_won
 func _ready() -> void:
 	game_state.changed.connect(_on_game_state_changed)
 
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("teste1"):
+		var units := get_tree().get_nodes_in_group("player_units")
+		if units.size() > 0:
+			var ai_unit := units[0] as BattleUnit
+			ai_unit.unit_ai.enabled = true
+
+	if event.is_action_pressed("teste2"):
+		var units := get_tree().get_nodes_in_group("player_units")
+		if units.size() > 1:
+			var ai_unit := units[1] as BattleUnit
+			ai_unit.unit_ai.enabled = true
+
 func _setup_battle_unit(unit_coord: Vector2i, new_unit: BattleUnit) -> void:
 	new_unit.global_position = game_area.get_global_from_tile(unit_coord) + Vector2(0, -Arena.QUARTER_CELL_SIZE.y)
-	new_unit.tree_exited.connect(_on_battle_unit_died)
+	#new_unit.tree_exited.connect(_on_battle_unit_died)
 	battle_unit_grid.add_unit(unit_coord, new_unit)
 
 func _clean_up_fight() -> void:
@@ -40,6 +53,7 @@ func _prepare_fight() -> void:
 	for unit_coord: Vector2i in game_area_unit_grid.get_all_occupied_tiles():
 		var unit: Unit = game_area_unit_grid.units[unit_coord]
 		var new_unit := scene_spawner.spawn_scene(battle_unit_grid) as BattleUnit
+		new_unit.add_to_group("player_units")
 		new_unit.stats = unit.stats
 		new_unit.stats.team = UnitStats.Team.PLAYER
 		_setup_battle_unit(unit_coord, new_unit)
