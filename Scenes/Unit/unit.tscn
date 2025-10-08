@@ -28,9 +28,9 @@ material = ExtResource("3_jbdwb")
 position = Vector2(16, 8)
 texture = ExtResource("1_hgpyh")
 region_enabled = true
-region_rect = Rect2(96, 0, 32, 32)
+region_rect = Rect2(96, 64, 32, 32)
 script = ExtResource("5_y2hb5")
-coordinates = Vector2i(3, 0)
+coordinates = Vector2i(3, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(16, 8)

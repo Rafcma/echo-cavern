@@ -19,7 +19,6 @@ const RARITY_COLORS := {
 const TARGET := {
 	Team.PLAYER: "enemy_units",
 	Team.ENEMY: "player_units"
-	
 }
 
 #Define sprite sheet a ser usado para cordenadas

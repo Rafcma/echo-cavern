@@ -1,4 +1,5 @@
-res://Scenes/Arena/arena.tscn
+res://default_bus_layout.tres
+res://Scenes/BattleUnit/battle_unit.tscn
 res://Scenes/Arena/tileset.tres
 res://assets/shaders/2d_outline_shader.tres
 res://data/traits/tank.tres
@@ -28,13 +29,7 @@ res://data/units/Fohhun.tres
 res://data/units/Athnan.tres
 res://data/unit_pool/unit_pool.tres
 res://data/player/player_stats.tres
-res://Scenes/BattleUnit/battle_unit.tscn
+res://data/enemy_units/zumbi.tres
+res://Scenes/Arena/arena.tscn
 res://Scenes/Unit/unit.tscn
 res://Scenes/Shop/shop.tscn
-res://Scenes/StartBattleButton/start_battle_button.tscn
-res://components/finite_state_machine.gd
-res://Scenes/BattleUnit/ai/unit_ai.gd
-res://Scenes/BattleUnit/battle_unit.gd
-res://Script/unit.gd
-res://data/enemy_units/zumbi.tres
-res://data/units/units_stats.gd
