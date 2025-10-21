@@ -15,7 +15,7 @@ const RARITY_COLORS := {
 	Rarity.LEGENDARY: Color("5a3a01"),
 }
 
-#constante pro state de combate
+#constante pro algoritmo de busca do target
 const TARGET := {
 	Team.PLAYER: "enemy_units",
 	Team.ENEMY: "player_units"
