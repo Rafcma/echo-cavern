@@ -72,7 +72,7 @@ func _set_xp(value: int) -> void:
 	
 	var xp_requirement: int = get_current_xp_requirement()
 	
-	while level < 10 and xp >= xp_requirement:
+	while level < MAX_LEVEL and xp >= xp_requirement:
 		level += 1
 		xp -= xp_requirement
 		xp_requirement = get_current_xp_requirement()

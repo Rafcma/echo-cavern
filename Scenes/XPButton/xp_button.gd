@@ -12,10 +12,10 @@ func _ready() -> void:
 
 func _on_player_stats_changed() -> void:
 	var has_enough_gold := player_stats.gold >= 4
-	var max_level := player_stats.level == player_stats.MAX_LEVEL
-	disabled = not has_enough_gold or max_level
+	# verificacao pra desabilitar o botao de xp
+	disabled = not has_enough_gold or player_stats.is_max_level()
 	
-	if has_enough_gold and not max_level:
+	if has_enough_gold and not player_stats.is_max_level():
 		v_box_container.modulate.a = 1.0
 	else:
 		v_box_container.modulate.a = 0.5

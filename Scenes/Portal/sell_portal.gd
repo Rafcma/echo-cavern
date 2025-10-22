@@ -8,7 +8,9 @@ extends Area2D
 @onready var outline_highlighter: OutlineHighlighter = $OutlineHighlighter
 @onready var gold: HBoxContainer = %Gold
 @onready var gold_label: Label = %GoldLabel
+@onready var flip_sprite: FlipSprite = $FlipSprite
 
+# personagem que vai ser vendido
 var current_unit: Unit
 
 
@@ -16,6 +18,12 @@ func _ready() -> void:
 	var units := get_tree().get_nodes_in_group("units")
 	for unit: Unit in units:
 		setup_unit(unit)
+
+func _physics_process(delta: float) -> void:
+	if not current_unit:
+		return
+	
+	flip_sprite.flip_sprite_towards(current_unit.global_position)
 
 func setup_unit(unit: Unit) -> void:
 	unit.drag_and_drop.dropped.connect(_on_unit_dropped.bind(unit))

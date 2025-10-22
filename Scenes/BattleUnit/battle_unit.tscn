@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3 uid="uid://dxhl75i6dblqy"]
+[gd_scene load_steps=20 format=3 uid="uid://dxhl75i6dblqy"]
 
 [ext_resource type="Texture2D" uid="uid://bjgvjtpm1bg8j" path="res://assets/sprites/rogues-outline.png" id="1_rimmb"]
 [ext_resource type="Script" uid="uid://ctrdmg4h5ygak" path="res://Scenes/BattleUnit/battle_unit.gd" id="1_ypo87"]
@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://d0kpd62w3c8q1" path="res://custom nodes/detect_range.gd" id="5_mejfm"]
 [ext_resource type="PackedScene" uid="uid://cjvd8trw33t3r" path="res://Scenes/TierIcon/tier_icon.tscn" id="5_ye0a6"]
 [ext_resource type="Script" uid="uid://oq1mvp21kfah" path="res://Scenes/BattleUnit/ai/unit_ai.gd" id="8_ofgtq"]
+[ext_resource type="Script" uid="uid://bqfkki7vj3f8y" path="res://components/flip_sprite.gd" id="10_30bro"]
 [ext_resource type="Script" uid="uid://c4sn8febrpnaa" path="res://custom nodes/target_finder.gd" id="10_uoivf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mejfm"]
@@ -235,6 +236,11 @@ offset_left = -20.0
 offset_top = -47.0
 offset_right = 20.0
 offset_bottom = -24.0
+
+[node name="FlipSprite" type="Node" parent="." node_paths=PackedStringArray("sprite")]
+script = ExtResource("10_30bro")
+sprite = NodePath("../Skin")
+metadata/_custom_type_script = "uid://bqfkki7vj3f8y"
 
 [node name="TargetFinder" type="Node" parent="." node_paths=PackedStringArray("actor")]
 script = ExtResource("10_uoivf")

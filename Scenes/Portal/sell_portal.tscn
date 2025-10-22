@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://7odo4ui55xc"]
+[gd_scene load_steps=13 format=3 uid="uid://7odo4ui55xc"]
 
 [ext_resource type="Material" uid="uid://bb8m5fhpi4wqn" path="res://assets/shaders/2d_outline_shader.tres" id="1_ddl06"]
 [ext_resource type="Script" uid="uid://cedtww4yxuw8e" path="res://Scenes/Portal/sell_portal.gd" id="1_ps1pd"]
@@ -9,6 +9,7 @@
 [ext_resource type="Theme" uid="uid://dfwyixi7xkn7k" path="res://assets/theme/game_theme.tres" id="4_ejxmx"]
 [ext_resource type="AudioStream" uid="uid://p1b7rsqtf0cc" path="res://assets/sfx/sell.ogg" id="4_f81ub"]
 [ext_resource type="Texture2D" uid="uid://uprkqdmiyl7r" path="res://assets/sprites/coin.png" id="6_ps1pd"]
+[ext_resource type="Script" uid="uid://bqfkki7vj3f8y" path="res://components/flip_sprite.gd" id="10_0bf3f"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ps1pd"]
 radius = 20.0
@@ -75,6 +76,11 @@ layout_mode = 2
 texture = ExtResource("6_ps1pd")
 expand_mode = 1
 stretch_mode = 5
+
+[node name="FlipSprite" type="Node" parent="." node_paths=PackedStringArray("sprite")]
+script = ExtResource("10_0bf3f")
+sprite = NodePath("../Visuals/Sprite2D")
+metadata/_custom_type_script = "uid://bqfkki7vj3f8y"
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="area_exited" from="." to="." method="_on_area_exited"]
