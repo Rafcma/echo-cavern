@@ -1,9 +1,23 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://obsotc8qe6yf"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=11 format=3 uid="uid://obsotc8qe6yf"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_gkttc"]
+[ext_resource type="AudioStream" uid="uid://eyjx57qspqgj" path="res://assets/sfx/bjorn_1.ogg" id="1_txkne"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_d21hg"]
+[ext_resource type="AudioStream" uid="uid://y2xuakbipa65" path="res://assets/sfx/bjorn_2.ogg" id="2_o37mt"]
 [ext_resource type="Resource" uid="uid://dwjyhpfgvcklv" path="res://data/traits/ranger.tres" id="3_d21hg"]
+[ext_resource type="AudioStream" uid="uid://bdseh6x313gqd" path="res://assets/sfx/bjorn_3.ogg" id="3_wam73"]
 [ext_resource type="Resource" uid="uid://cfb0ybn0w8v5n" path="res://data/traits/elf.tres" id="4_ct5yc"]
+[ext_resource type="AudioStream" uid="uid://ookfpdkg1k3v" path="res://assets/sfx/bjorn_4.ogg" id="4_rbhcj"]
+[ext_resource type="PackedScene" uid="uid://bp7smoftylk03" path="res://Scenes/_effects/attack_effect.tscn" id="5_mucyj"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_f6uta"]
+playback_mode = 1
+random_pitch = 1.2
+streams_count = 4
+stream_0/stream = ExtResource("1_txkne")
+stream_1/stream = ExtResource("2_o37mt")
+stream_2/stream = ExtResource("3_wam73")
+stream_3/stream = ExtResource("4_rbhcj")
 
 [resource]
 script = ExtResource("1_gkttc")
@@ -24,4 +38,6 @@ attack_speed = 1.0
 armor = 0
 magic_resist = 0
 attack_range = 4
+melee_attack = ExtResource("5_mucyj")
+auto_attack_sound = SubResource("AudioStreamRandomizer_f6uta")
 metadata/_custom_type_script = "uid://chxgtcdge7max"

@@ -1,5 +1,4 @@
-res://default_bus_layout.tres
-res://Scenes/Arena/arena.tscn
+res://Scenes/Portal/sell_portal.tscn
 res://Scenes/Arena/tileset.tres
 res://assets/shaders/2d_outline_shader.tres
 res://data/traits/tank.tres
@@ -30,19 +29,16 @@ res://data/units/Athnan.tres
 res://data/unit_pool/unit_pool.tres
 res://data/player/player_stats.tres
 res://data/enemy_units/zumbi.tres
-res://data/player/player_stats.gd
-res://Scenes/XP_Tracker/xp_tracker.gd
-res://Scenes/XPButton/xp_button.gd
+res://components/attack.gd
 res://Scenes/BattleUnit/battle_unit.tscn
+res://Scenes/BattleUnit/battle_unit.gd
+res://data/units/units_stats.gd
+res://Scenes/Arena/arena.tscn
 res://Scenes/Unit/unit.tscn
 res://Scenes/Shop/shop.tscn
-res://data/game_state/game_state.gd
-res://custom nodes/unit_spawner.gd
-res://Scenes/StartBattleButton/start_battle_button.gd
-res://custom nodes/unit_mover.gd
-res://components/flip_sprite.gd
-res://Scenes/Portal/sell_portal.tscn
-res://Scenes/Portal/sell_portal.gd
-res://Scenes/BattleUnit/battle_unit.gd
-res://components/one_time_animation.gd
-res://components/attack.gd
+res://Scenes/_effects/attack_effect.tscn
+res://Scenes/AudioPlayer/sfx_player.tscn
+res://Scenes/BattleUnit/ai/auto_attack_state.gd
+res://Scenes/BattleUnit/ai/unit_ai.gd
+res://Scenes/BattleUnit/ai/chase_state.gd
+res://custom nodes/battle_handler.gd

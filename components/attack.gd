@@ -9,6 +9,12 @@ extends Node
 
 
 func attack(target: Vector2) -> Node2D:
+	#mira o ataque
 	var angle := parent.global_position.direction_to(target).angle()
 	anchor.rotation = angle
+	#spawn point pro ataque
+	var attack_scene := spawner.spawn_scene(get_tree().root) as Node2D
+	attack_scene.global_position = spawn_point.global_position
+	attack_scene.rotation = angle
 	
+	return attack_scene
