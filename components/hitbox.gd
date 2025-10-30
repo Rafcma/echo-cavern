@@ -1,3 +1,4 @@
+@tool
 @icon("res://assets/icons/sword-gray.png")
 class_name HitBox
 extends Area2D

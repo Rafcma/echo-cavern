@@ -1,4 +1,5 @@
-res://Scenes/BattleUnit/battle_unit.tscn
+res://default_bus_layout.tres
+res://Scenes/_effects/attack_effect.tscn
 res://Scenes/Arena/tileset.tres
 res://assets/shaders/2d_outline_shader.tres
 res://data/traits/tank.tres
@@ -29,10 +30,15 @@ res://data/units/Athnan.tres
 res://data/unit_pool/unit_pool.tres
 res://data/player/player_stats.tres
 res://data/enemy_units/zumbi.tres
-res://Scenes/BattleUnit/ai/chase_state.gd
-res://Scenes/Arena/arena.tscn
-res://Scenes/Unit/unit.tscn
-res://Scenes/_effects/attack_effect.tscn
+res://custom nodes/detect_range.gd
+res://data/units/units_stats.gd
+res://Scenes/BattleUnit/ai/auto_attack_state.gd
+res://Scenes/BattleUnit/battle_unit.gd
 res://Scenes/HealthBar/health_bar.tscn
-res://custom nodes/battle_handler.gd
-res://components/one_time_animation.gd
+res://Scenes/Arena/arena.tscn
+res://Scenes/BattleUnit/battle_unit.tscn
+res://Scenes/Unit/unit.tscn
+res://components/projectile.gd
+res://components/hitbox.gd
+res://Scenes/_projectiles/default_arrow.tscn
+res://Scenes/BattleUnit/ai/stuck_state.gd

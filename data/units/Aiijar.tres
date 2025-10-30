@@ -1,23 +1,19 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=11 format=3 uid="uid://obsotc8qe6yf"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=9 format=3 uid="uid://obsotc8qe6yf"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_gkttc"]
-[ext_resource type="AudioStream" uid="uid://eyjx57qspqgj" path="res://assets/sfx/bjorn_1.ogg" id="1_txkne"]
+[ext_resource type="AudioStream" uid="uid://c3vttm2ahoywu" path="res://assets/sfx/robin_1.wav" id="1_xkk27"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_d21hg"]
-[ext_resource type="AudioStream" uid="uid://y2xuakbipa65" path="res://assets/sfx/bjorn_2.ogg" id="2_o37mt"]
+[ext_resource type="PackedScene" uid="uid://dxhk2lb7mwuhn" path="res://Scenes/_projectiles/default_arrow.tscn" id="3_21sb0"]
 [ext_resource type="Resource" uid="uid://dwjyhpfgvcklv" path="res://data/traits/ranger.tres" id="3_d21hg"]
-[ext_resource type="AudioStream" uid="uid://bdseh6x313gqd" path="res://assets/sfx/bjorn_3.ogg" id="3_wam73"]
 [ext_resource type="Resource" uid="uid://cfb0ybn0w8v5n" path="res://data/traits/elf.tres" id="4_ct5yc"]
-[ext_resource type="AudioStream" uid="uid://ookfpdkg1k3v" path="res://assets/sfx/bjorn_4.ogg" id="4_rbhcj"]
 [ext_resource type="PackedScene" uid="uid://bp7smoftylk03" path="res://Scenes/_effects/attack_effect.tscn" id="5_mucyj"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_f6uta"]
 playback_mode = 1
-random_pitch = 1.2
-streams_count = 4
-stream_0/stream = ExtResource("1_txkne")
-stream_1/stream = ExtResource("2_o37mt")
-stream_2/stream = ExtResource("3_wam73")
-stream_3/stream = ExtResource("4_rbhcj")
+random_pitch = 1.25
+random_volume_offset_db = 0.2
+streams_count = 1
+stream_0/stream = ExtResource("1_xkk27")
 
 [resource]
 script = ExtResource("1_gkttc")
@@ -39,5 +35,6 @@ armor = 0
 magic_resist = 0
 attack_range = 4
 melee_attack = ExtResource("5_mucyj")
+ranged_attack = ExtResource("3_21sb0")
 auto_attack_sound = SubResource("AudioStreamRandomizer_f6uta")
 metadata/_custom_type_script = "uid://chxgtcdge7max"

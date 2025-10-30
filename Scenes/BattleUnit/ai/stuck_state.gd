@@ -3,7 +3,7 @@ extends State
 
 signal timeout
 
-const STUCK_WAIT_TIME := 0.5
+const STUCK_WAIT_TIME := 0.3
 
 var elapsed = 0.0
 
