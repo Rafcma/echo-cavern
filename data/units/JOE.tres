@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://bou5xbr8rh3w8"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=6 format=3 uid="uid://bou5xbr8rh3w8"]
 
+[ext_resource type="PackedScene" uid="uid://bp7smoftylk03" path="res://Scenes/_effects/attack_effect.tscn" id="1_16kfi"]
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_depum"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_sbobw"]
 [ext_resource type="Resource" uid="uid://beshg0yl0q71o" path="res://data/traits/tank.tres" id="3_16kfi"]
@@ -24,4 +25,5 @@ attack_speed = 0.0
 armor = 0
 magic_resist = 0
 attack_range = 0
+melee_attack = ExtResource("1_16kfi")
 metadata/_custom_type_script = "uid://chxgtcdge7max"

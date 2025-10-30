@@ -58,7 +58,7 @@ func chase() -> void:
 	)
 
 func _end_chase() -> void:
-	target_reached.emit(actor_unit.target_finder.targets_in_range[0])
+	target_reached.emit.call_deferred(actor_unit.target_finder.targets_in_range[0])
 
 func _has_target_in_range() -> bool:
 	return actor_unit.target_finder.has_target_in_range()

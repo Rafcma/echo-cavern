@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=5 format=3 uid="uid://cy7pcfn8t2h1p"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=6 format=3 uid="uid://cy7pcfn8t2h1p"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_gvy76"]
+[ext_resource type="PackedScene" uid="uid://bp7smoftylk03" path="res://Scenes/_effects/attack_effect.tscn" id="1_haed8"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_0scxr"]
 [ext_resource type="Resource" uid="uid://bdss4haa0udug" path="res://data/traits/demon.tres" id="3_gvcpy"]
 [ext_resource type="Resource" uid="uid://dwjyhpfgvcklv" path="res://data/traits/ranger.tres" id="4_gvcpy"]
@@ -24,4 +25,5 @@ attack_speed = 0.0
 armor = 0
 magic_resist = 0
 attack_range = 1
+melee_attack = ExtResource("1_haed8")
 metadata/_custom_type_script = "uid://chxgtcdge7max"

@@ -21,6 +21,6 @@ offset_right = 31.0
 offset_bottom = -11.0
 theme_override_styles/background = SubResource("StyleBoxFlat_hgpyh")
 theme_override_styles/fill = SubResource("StyleBoxFlat_15sed")
-value = 50.0
+value = 80.0
 show_percentage = false
 script = ExtResource("1_xg8ul")

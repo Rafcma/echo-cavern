@@ -1,3 +1,4 @@
+@icon("res://assets/icons/refresh-gray.png")
 class_name FlipSprite
 extends Node
 
