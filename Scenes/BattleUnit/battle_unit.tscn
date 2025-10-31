@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bjgvjtpm1bg8j" path="res://assets/sprites/rogues-outline.png" id="1_rimmb"]
 [ext_resource type="Script" uid="uid://ctrdmg4h5ygak" path="res://Scenes/BattleUnit/battle_unit.gd" id="1_ypo87"]
-[ext_resource type="Resource" uid="uid://obsotc8qe6yf" path="res://data/units/Aiijar.tres" id="2_ye0a6"]
+[ext_resource type="Resource" uid="uid://dj1s8jjcb1t2u" path="res://data/units/Dredmour.tres" id="2_rduek"]
 [ext_resource type="Script" uid="uid://bpfvys3yg0516" path="res://components/packed_sprite2d.gd" id="2_ypo87"]
 [ext_resource type="PackedScene" uid="uid://bs5kfqu2dsqa0" path="res://Scenes/HealthBar/health_bar.tscn" id="3_jwvv0"]
 [ext_resource type="PackedScene" uid="uid://bsl0vdsn76w7a" path="res://Scenes/ManaBar/mana_bar.tscn" id="4_ofgtq"]
@@ -184,14 +184,14 @@ _data = {
 collision_layer = 0
 collision_mask = 0
 script = ExtResource("1_ypo87")
-stats = ExtResource("2_ye0a6")
+stats = ExtResource("2_rduek")
 
 [node name="Skin" type="Sprite2D" parent="."]
 texture = ExtResource("1_rimmb")
 region_enabled = true
-region_rect = Rect2(64, 128, 32, 32)
+region_rect = Rect2(128, 128, 32, 32)
 script = ExtResource("2_ypo87")
-coordinates = Vector2i(2, 4)
+coordinates = Vector2i(4, 4)
 metadata/_custom_type_script = "uid://bpfvys3yg0516"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]

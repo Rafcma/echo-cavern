@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=9 format=3 uid="uid://obsotc8qe6yf"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=8 format=3 uid="uid://obsotc8qe6yf"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_gkttc"]
 [ext_resource type="AudioStream" uid="uid://c3vttm2ahoywu" path="res://assets/sfx/robin_1.wav" id="1_xkk27"]
@@ -6,7 +6,6 @@
 [ext_resource type="PackedScene" uid="uid://dxhk2lb7mwuhn" path="res://Scenes/_projectiles/default_arrow.tscn" id="3_21sb0"]
 [ext_resource type="Resource" uid="uid://dwjyhpfgvcklv" path="res://data/traits/ranger.tres" id="3_d21hg"]
 [ext_resource type="Resource" uid="uid://cfb0ybn0w8v5n" path="res://data/traits/elf.tres" id="4_ct5yc"]
-[ext_resource type="PackedScene" uid="uid://bp7smoftylk03" path="res://Scenes/_effects/attack_effect.tscn" id="5_mucyj"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_f6uta"]
 playback_mode = 1
@@ -30,11 +29,10 @@ max_mana = 20
 starting_mana = 0
 attack_damage = Array[int]([2, 3, 4])
 ability_power = 0
-attack_speed = 1.0
+attack_speed = 0.7
 armor = 0
 magic_resist = 0
-attack_range = 4
-melee_attack = ExtResource("5_mucyj")
+attack_range = 5
 ranged_attack = ExtResource("3_21sb0")
 auto_attack_sound = SubResource("AudioStreamRandomizer_f6uta")
 metadata/_custom_type_script = "uid://chxgtcdge7max"

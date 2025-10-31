@@ -58,7 +58,7 @@ const MOVE_ONE_TILE_SPEED := 1.0
 @export var armor: int
 @export var magic_resist: int
 @export_range(1, MAX_ATTACK_RANGE) var attack_range: int
-@export var melee_attack: PackedScene = preload("res://Scenes/_effects/attack_effect.tscn")
+@export var melee_attack: PackedScene
 @export var ranged_attack: PackedScene 
 @export var ability: PackedScene
 @export var auto_attack_sound: AudioStream

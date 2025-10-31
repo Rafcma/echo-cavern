@@ -1,10 +1,17 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=6 format=3 uid="uid://c30237lrha4xu"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=8 format=3 uid="uid://c30237lrha4xu"]
 
-[ext_resource type="PackedScene" uid="uid://bp7smoftylk03" path="res://Scenes/_effects/attack_effect.tscn" id="1_86atd"]
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_odykb"]
+[ext_resource type="AudioStream" uid="uid://c3vttm2ahoywu" path="res://assets/sfx/robin_1.wav" id="1_rpnvv"]
+[ext_resource type="PackedScene" uid="uid://b0hasibukahn6" path="res://Scenes/_projectiles/purple_bolt_spear.tscn" id="2_61tk0"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_r4nry"]
 [ext_resource type="Resource" uid="uid://tjbore23klo4" path="res://data/traits/wizard.tres" id="3_86atd"]
 [ext_resource type="Resource" uid="uid://bdss4haa0udug" path="res://data/traits/demon.tres" id="4_rpnvv"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_v52po"]
+random_pitch = 2.0
+random_volume_offset_db = 0.56
+streams_count = 1
+stream_0/stream = ExtResource("1_rpnvv")
 
 [resource]
 script = ExtResource("1_odykb")
@@ -16,14 +23,15 @@ traits = Array[ExtResource("2_r4nry")]([ExtResource("4_rpnvv"), ExtResource("3_8
 pool_count = 5
 skin_coordinates = Vector2i(3, 3)
 team = 0
-max_health = Array[int]([])
-max_mana = 0
-starting_mana = 0
-attack_damage = Array[int]([])
-ability_power = 0
-attack_speed = 0.0
+max_health = Array[int]([24, 34, 46])
+max_mana = 60
+starting_mana = 20
+attack_damage = Array[int]([2, 3, 5])
+ability_power = 14
+attack_speed = 0.9
 armor = 0
 magic_resist = 0
-attack_range = 0
-melee_attack = ExtResource("1_86atd")
+attack_range = 5
+ranged_attack = ExtResource("2_61tk0")
+auto_attack_sound = SubResource("AudioStreamRandomizer_v52po")
 metadata/_custom_type_script = "uid://chxgtcdge7max"
