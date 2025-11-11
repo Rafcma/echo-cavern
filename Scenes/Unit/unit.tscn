@@ -37,7 +37,6 @@ position = Vector2(16, 8)
 shape = SubResource("RectangleShape2D_hgpyh")
 
 [node name="HealthBar" parent="." instance=ExtResource("6_5vvm1")]
-value = 100.0
 
 [node name="ManaBar" parent="." instance=ExtResource("7_0merg")]
 

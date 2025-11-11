@@ -138,6 +138,7 @@ tile = Vector2i(3, 0)
 position = Vector2(80, 288)
 
 [node name="UnitNavigationDebug" type="Node2D" parent="." node_paths=PackedStringArray("game_area")]
+visible = false
 position = Vector2(160, 32)
 script = ExtResource("9_itsj3")
 color = Color(0.721569, 0.647059, 0.992157, 0.568627)
@@ -211,9 +212,9 @@ arena_grid = NodePath("../../GameArea/ArenaUnitGrid")
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -36.0
+offset_left = -35.0
 offset_top = 2.0
-offset_right = -4.0
+offset_right = 48.0
 offset_bottom = 26.0
 grow_horizontal = 2
 game_state = ExtResource("12_d81lm")

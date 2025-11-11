@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://cfooib4a4a4f8" path="res://components/hitbox.gd" id="2_ukooi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jfaud"]
-size = Vector2(20, 10)
+size = Vector2(19, 10)
 
 [sub_resource type="Animation" id="Animation_bj1ay"]
 length = 0.001
@@ -59,6 +59,7 @@ script = ExtResource("2_ukooi")
 metadata/_custom_type_script = "uid://cfooib4a4a4f8"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+position = Vector2(-0.5, 0)
 shape = SubResource("RectangleShape2D_jfaud")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]

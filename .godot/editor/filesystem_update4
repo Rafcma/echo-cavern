@@ -34,7 +34,6 @@ res://Scenes/BattleUnit/battle_unit.tscn
 res://Scenes/Unit/unit.tscn
 res://Scenes/_effects/attack_effect.tscn
 res://Scenes/_projectiles/default_arrow.tscn
-res://Scenes/_effects/claw_attack_effect.tscn
-res://data/units/units_stats.gd
-res://Scenes/_projectiles/fire_spear.tscn
-res://Scenes/_projectiles/purple_bolt_spear.tscn
+res://Scenes/_abilities/multi_arrows.tscn
+res://Scenes/ManaBar/mana_bar.tscn
+res://Scenes/HealthBar/health_bar.tscn

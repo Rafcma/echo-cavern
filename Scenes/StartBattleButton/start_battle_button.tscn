@@ -1,13 +1,13 @@
 [gd_scene load_steps=3 format=3 uid="uid://c1bks4m4onwoa"]
 
 [ext_resource type="Script" uid="uid://jhkrcses5lph" path="res://Scenes/StartBattleButton/start_battle_button.gd" id="1_8n3j1"]
-[ext_resource type="Texture2D" uid="uid://defe0j2c4ma3c" path="res://assets/sprites/mine-start.png" id="1_kc3cj"]
+[ext_resource type="Texture2D" uid="uid://ojps0xieu8h4" path="res://assets/sprites/lutar-start-btn.png" id="2_8n3j1"]
 
 [node name="StartBattleButton" type="Button"]
 self_modulate = Color(0.956721, 0.622855, 1, 1)
 custom_minimum_size = Vector2(32, 24)
-offset_right = 8.0
-offset_bottom = 8.0
+offset_right = 81.0
+offset_bottom = 24.0
 focus_mode = 0
 script = ExtResource("1_8n3j1")
 
@@ -25,6 +25,6 @@ offset_right = 10.0
 offset_bottom = 10.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_kc3cj")
+texture = ExtResource("2_8n3j1")
 expand_mode = 1
 stretch_mode = 3

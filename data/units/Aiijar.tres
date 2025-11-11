@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=8 format=3 uid="uid://obsotc8qe6yf"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=9 format=3 uid="uid://obsotc8qe6yf"]
 
+[ext_resource type="PackedScene" uid="uid://dwmfb57ux6y02" path="res://Scenes/_abilities/multi_arrows.tscn" id="1_21sb0"]
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_gkttc"]
 [ext_resource type="AudioStream" uid="uid://c3vttm2ahoywu" path="res://assets/sfx/robin_1.wav" id="1_xkk27"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_d21hg"]
@@ -25,7 +26,7 @@ pool_count = 5
 skin_coordinates = Vector2i(2, 0)
 team = 0
 max_health = Array[int]([8, 12, 18])
-max_mana = 20
+max_mana = 30
 starting_mana = 0
 attack_damage = Array[int]([2, 3, 4])
 ability_power = 0
@@ -34,5 +35,6 @@ armor = 0
 magic_resist = 0
 attack_range = 5
 ranged_attack = ExtResource("3_21sb0")
+ability = ExtResource("1_21sb0")
 auto_attack_sound = SubResource("AudioStreamRandomizer_f6uta")
 metadata/_custom_type_script = "uid://chxgtcdge7max"
