@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=8 format=3 uid="uid://c30237lrha4xu"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=9 format=3 uid="uid://c30237lrha4xu"]
 
+[ext_resource type="PackedScene" uid="uid://dwmfb57ux6y02" path="res://Scenes/_abilities/multi_arrows.tscn" id="1_61tk0"]
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_odykb"]
 [ext_resource type="AudioStream" uid="uid://c3vttm2ahoywu" path="res://assets/sfx/robin_1.wav" id="1_rpnvv"]
 [ext_resource type="PackedScene" uid="uid://b0hasibukahn6" path="res://Scenes/_projectiles/purple_bolt_spear.tscn" id="2_61tk0"]
@@ -33,5 +34,6 @@ armor = 0
 magic_resist = 0
 attack_range = 5
 ranged_attack = ExtResource("2_61tk0")
+ability = ExtResource("1_61tk0")
 auto_attack_sound = SubResource("AudioStreamRandomizer_v52po")
 metadata/_custom_type_script = "uid://chxgtcdge7max"

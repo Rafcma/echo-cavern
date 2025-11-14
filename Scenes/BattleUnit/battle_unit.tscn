@@ -230,6 +230,7 @@ offset_left = -14.0
 offset_top = -22.0
 offset_right = 14.0
 offset_bottom = -19.0
+step = 1.0
 
 [node name="TierIcon" parent="." instance=ExtResource("5_ye0a6")]
 z_index = 1

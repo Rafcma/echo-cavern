@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=10 format=3 uid="uid://dj1s8jjcb1t2u"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=11 format=3 uid="uid://dj1s8jjcb1t2u"]
 
 [ext_resource type="AudioStream" uid="uid://eyjx57qspqgj" path="res://assets/sfx/bjorn_1.ogg" id="1_gnmq7"]
+[ext_resource type="PackedScene" uid="uid://bq012wja42ksi" path="res://Scenes/_abilities/melee_swing.tscn" id="1_oho2s"]
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_xf0u6"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_k6soo"]
 [ext_resource type="AudioStream" uid="uid://y2xuakbipa65" path="res://assets/sfx/bjorn_2.ogg" id="2_oho2s"]
@@ -37,5 +38,6 @@ armor = 0
 magic_resist = 0
 attack_range = 1
 melee_attack = ExtResource("5_7qidc")
+ability = ExtResource("1_oho2s")
 auto_attack_sound = SubResource("AudioStreamRandomizer_pci7y")
 metadata/_custom_type_script = "uid://chxgtcdge7max"

@@ -1,10 +1,10 @@
-UnitAbility
-SceneSpawner
 AnimationPlayer
 CollisionShape2D
-Sprite2D
-VisibleOnScreenNotifier2D
 HitBox
+Sprite2D
+UnitAbility
+SceneSpawner
+VisibleOnScreenNotifier2D
 Projectile
 Attack
 Timer
@@ -12,4 +12,3 @@ OneTimeAnimation
 Marker2D
 Node2D
 Node
-FlipSprite

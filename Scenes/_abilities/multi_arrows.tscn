@@ -1,9 +1,11 @@
-[gd_scene load_steps=2 format=3 uid="uid://dwmfb57ux6y02"]
+[gd_scene load_steps=3 format=3 uid="uid://dwmfb57ux6y02"]
 
 [ext_resource type="Script" uid="uid://b7r1yc8tq23f4" path="res://Scenes/_abilities/multi_arrows.gd" id="1_i70ot"]
+[ext_resource type="AudioStream" uid="uid://b07onq65vyjla" path="res://assets/sfx/robin_spell.wav" id="2_wffyu"]
 
 [node name="MultiArrows" type="Node2D"]
 script = ExtResource("1_i70ot")
 extra_shots_per_tier = Array[int]([1, 2, 3])
 time_between_extra_shots = 0.15
+sound = ExtResource("2_wffyu")
 metadata/_custom_type_script = "uid://d0n4t2xfhktug"

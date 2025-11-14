@@ -1,0 +1,179 @@
+[gd_scene load_steps=10 format=3 uid="uid://bq012wja42ksi"]
+
+[ext_resource type="Script" uid="uid://cig8e2sa23ehh" path="res://Scenes/_abilities/melee_swing.gd" id="1_sjxsh"]
+[ext_resource type="Texture2D" uid="uid://gbg6p2tjcvf2" path="res://assets/sprites/items.png" id="2_1a1pd"]
+[ext_resource type="AudioStream" uid="uid://omaponbuj0gx" path="res://assets/sfx/bjorn_spell.ogg" id="2_1amd7"]
+[ext_resource type="Texture2D" uid="uid://pqbmrlxdbamv" path="res://assets/sprites/effects_projectiles/bjorn_cast_smear.png" id="3_1amd7"]
+[ext_resource type="Script" uid="uid://cfooib4a4a4f8" path="res://components/hitbox.gd" id="4_v58nk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6r2as"]
+size = Vector2(9, 18)
+
+[sub_resource type="Animation" id="Animation_ilci6"]
+resource_name = "swing"
+length = 0.65
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.55, 0.65),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.9, 0.9), Vector2(1.1, 1.1), Vector2(1.1, 1.1), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.65),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.261799, 6.28319]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Smear:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.55),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Smear:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [1, 0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("HitBox/CollisionShape2D:disabled")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.55),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+
+[sub_resource type="Animation" id="Animation_7qf3j"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Smear:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Smear:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("HitBox/CollisionShape2D:disabled")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_k13vb"]
+_data = {
+&"RESET": SubResource("Animation_7qf3j"),
+&"swing": SubResource("Animation_ilci6")
+}
+
+[node name="MeleeSwing" type="Node2D"]
+script = ExtResource("1_sjxsh")
+base_damage_per_tier = Array[int]([5, 8, 10])
+sound = ExtResource("2_1amd7")
+metadata/_custom_type_script = "uid://d0n4t2xfhktug"
+
+[node name="Weapon" type="Sprite2D" parent="."]
+position = Vector2(-32, -32)
+texture = ExtResource("2_1a1pd")
+region_enabled = true
+region_rect = Rect2(32, 224, 32, 32)
+
+[node name="Smear" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0.784314)
+position = Vector2(-32, -32)
+texture = ExtResource("3_1amd7")
+hframes = 2
+frame = 1
+
+[node name="HitBox" type="Area2D" parent="."]
+position = Vector2(-34, -37)
+script = ExtResource("4_v58nk")
+metadata/_custom_type_script = "uid://cfooib4a4a4f8"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+rotation = -0.785398
+shape = SubResource("RectangleShape2D_6r2as")
+disabled = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_k13vb")
+}

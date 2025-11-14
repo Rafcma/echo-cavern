@@ -9,11 +9,11 @@ func use() -> void:
 	var all_enemies := get_tree().get_nodes_in_group(UnitStats.TARGET[caster.stats.team])
 	var tween := caster.create_tween()
 	
-	for _i in extra_shots_per_tier[caster.stats.tier-1]:
+	for _i in range(extra_shots_per_tier[caster.stats.tier - 1]):
 		tween.tween_interval(time_between_extra_shots)
 		tween.tween_callback(_spawn_extra_projectile.bind(all_enemies))
 		
-		tween.finished.connect(ability_cast_finished.emit)
+	tween.finished.connect(ability_cast_finished.emit)
 	
 
 func _spawn_extra_projectile(enemies: Array[Node]) -> void:
