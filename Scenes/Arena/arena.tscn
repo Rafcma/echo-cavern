@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dsa6aietx6efa" path="res://Script/arena.gd" id="1_6o3nl"]
 [ext_resource type="TileSet" uid="uid://d3umwuq1jm8g4" path="res://Scenes/Arena/tileset.tres" id="1_b8w6q"]
 [ext_resource type="Texture2D" uid="uid://mbxv0ayrsu3d" path="res://assets/sprites/star_particle.png" id="2_fp5lk"]
-[ext_resource type="AudioStream" uid="uid://dwse76yhsgxvm" path="res://assets/music/alexander_ehlers_twists.ogg" id="2_lrmtw"]
+[ext_resource type="AudioStream" uid="uid://1j5a6rwe3xke" path="res://assets/music/EC-OST-FULL-OGG.ogg" id="2_itsj3"]
 [ext_resource type="Script" uid="uid://by6mpmhtii0tt" path="res://custom nodes/play_area.gd" id="4_11not"]
 [ext_resource type="Script" uid="uid://ckxa3vgutoh42" path="res://custom nodes/unit_grid.gd" id="4_t7yvt"]
 [ext_resource type="Script" uid="uid://dn23lsrqqsdlp" path="res://components/tile_highlighter.gd" id="6_qnyor"]
@@ -49,7 +49,7 @@ color = Color(0.682353, 0.34902, 1, 0.631373)
 
 [node name="Arena" type="Node2D"]
 script = ExtResource("1_6o3nl")
-arena_music_stream = ExtResource("2_lrmtw")
+arena_music_stream = ExtResource("2_itsj3")
 metadata/_edit_lock_ = true
 
 [node name="Visuals" type="Node2D" parent="."]

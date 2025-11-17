@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=8 format=3 uid="uid://cw6lqkjcyn0me"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=9 format=3 uid="uid://cw6lqkjcyn0me"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_is5wc"]
+[ext_resource type="PackedScene" uid="uid://dwmfb57ux6y02" path="res://Scenes/_abilities/multi_arrows.tscn" id="1_nktlx"]
 [ext_resource type="AudioStream" uid="uid://c3vttm2ahoywu" path="res://assets/sfx/robin_1.wav" id="1_wgtnl"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_0jpb3"]
 [ext_resource type="PackedScene" uid="uid://ca7vnlkh7he8c" path="res://Scenes/_projectiles/fire_spear.tscn" id="2_nktlx"]
@@ -18,20 +19,16 @@ script = ExtResource("1_is5wc")
 name = "Hellfire"
 rarity = 2
 gold_cost = 3
-tier = 1
 traits = Array[ExtResource("2_0jpb3")]([ExtResource("4_wgtnl"), ExtResource("3_8aq5f")])
-pool_count = 5
 skin_coordinates = Vector2i(1, 4)
-team = 0
 max_health = Array[int]([26, 36, 48])
 max_mana = 60
 starting_mana = 10
 attack_damage = Array[int]([2, 3, 5])
 ability_power = 12
 attack_speed = 0.9
-armor = 0
-magic_resist = 0
 attack_range = 4
 ranged_attack = ExtResource("2_nktlx")
+ability = ExtResource("1_nktlx")
 auto_attack_sound = SubResource("AudioStreamRandomizer_0j0f3")
 metadata/_custom_type_script = "uid://chxgtcdge7max"
