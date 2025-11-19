@@ -1,3 +1,7 @@
+res://__ui/themes
+res://Scenes/Menu
+res://Scenes/Menu/Menu_v2
+res://Scenes
 res://Scenes/_abilities
 res://Scenes/_projectiles
 D:/Usuario/Desktop/Desenvolvimento - Versões/echo-cavern-version
@@ -16,7 +20,3 @@ res://Scenes/AudioPlayer
 res://Scenes/Traits
 res://Scenes/Trait_UI
 res://data/traits
-res://Scenes/TeamSizeUI
-res://Scenes/TierIcon
-res://data/unit_pool
-res://Scenes/XPButton

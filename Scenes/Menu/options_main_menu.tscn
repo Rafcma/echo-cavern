@@ -1,0 +1,60 @@
+[gd_scene load_steps=5 format=3 uid="uid://d68dvf33q2ln"]
+
+[ext_resource type="Theme" uid="uid://bu5v12ui6s2j3" path="res://__ui/themes/tema_v2.tres" id="1_d6h8t"]
+[ext_resource type="Script" uid="uid://cojt33hkgrajl" path="res://Scenes/Menu/options_main_menu.gd" id="1_ixkpe"]
+[ext_resource type="FontFile" uid="uid://wqfms7k4ykv2" path="res://assets/font/abaddon_bold.ttf" id="1_o6mx4"]
+[ext_resource type="PackedScene" uid="uid://jg7eybrghcwp" path="res://Scenes/Menu/settings_tab.tscn" id="3_k4p5r"]
+
+[node name="OptionsMainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_d6h8t")
+script = ExtResource("1_ixkpe")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = -48
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 5
+theme_override_fonts/font = ExtResource("1_o6mx4")
+theme_override_font_sizes/font_size = 32
+text = "Configurações"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingsTab" parent="MarginContainer/VBoxContainer" instance=ExtResource("3_k4p5r")]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="QuitOptionsBtn" type="Button" parent="MarginContainer/VBoxContainer"]
+z_index = 1
+z_as_relative = false
+custom_minimum_size = Vector2(80, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+focus_mode = 0
+text = "Sair"

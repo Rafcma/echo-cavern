@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://daqyst7ln667n" path="res://Scenes/Trait_UI/trait_ui.tscn" id="1_ju5f3"]
 [ext_resource type="Script" uid="uid://cbcjlmy2icurl" path="res://Scenes/Traits/traits.gd" id="1_n1fva"]
-[ext_resource type="Script" path="res://components/scene_spawner.gd" id="3_0odh6"]
+[ext_resource type="Script" uid="uid://br017kbxir65y" path="res://components/scene_spawner.gd" id="3_0odh6"]
 
 [node name="Traits" type="Control"]
 layout_mode = 3
@@ -12,10 +12,10 @@ script = ExtResource("1_n1fva")
 [node name="TraitsContainer" type="VBoxContainer" parent="."]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 6.0
-offset_top = 5.0
-offset_right = 78.0
-offset_bottom = 261.0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 77.0
+offset_bottom = 259.0
 
 [node name="TraitUI" parent="TraitsContainer" instance=ExtResource("1_ju5f3")]
 layout_mode = 2

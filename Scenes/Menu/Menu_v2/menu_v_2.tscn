@@ -1,0 +1,181 @@
+[gd_scene load_steps=5 format=3 uid="uid://b0lfiprukp5r3"]
+
+[ext_resource type="FontFile" uid="uid://wqfms7k4ykv2" path="res://assets/font/abaddon_bold.ttf" id="1_kwwoi"]
+[ext_resource type="Script" uid="uid://d8vq03uwntmy" path="res://Scenes/Menu/Menu_v2/menu_v_2.gd" id="2_02qcy"]
+[ext_resource type="Texture2D" uid="uid://58xh1pq3jpxe" path="res://assets/sprites/UI-Menu/menu_img.png" id="2_aqfi3"]
+
+[sub_resource type="Theme" id="Theme_02qcy"]
+default_font = ExtResource("1_kwwoi")
+default_font_size = 32
+
+[node name="Menu_v2" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_02qcy")
+script = ExtResource("2_02qcy")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.09641511, 0.026982142, 0.19676697, 1)
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_aqfi3")
+expand_mode = 3
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+text = "Echo Cavern"
+
+[node name="PlayButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="SettingsButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="QuitButton" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="SettingsPanel" type="Control" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="SettingsPanel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TabContainer" type="TabContainer" parent="SettingsPanel/PanelContainer"]
+layout_mode = 2
+current_tab = 0
+
+[node name="AudioTab" type="Control" parent="SettingsPanel/PanelContainer/TabContainer"]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer"]
+layout_mode = 2
+text = "Audio"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Master"
+
+[node name="HSlider" type="HSlider" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "Musica"
+
+[node name="HSlider" type="HSlider" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+text = "SFX"
+
+[node name="HSlider" type="HSlider" parent="SettingsPanel/PanelContainer/TabContainer/AudioTab/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+
+[node name="ControlsTab" type="Control" parent="SettingsPanel/PanelContainer/TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer"]
+layout_mode = 2
+text = "Atalhos"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Vender"
+
+[node name="Button" type="Button" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "Rodar"
+
+[node name="Button" type="Button" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+text = "EXP"
+
+[node name="Button" type="Button" parent="SettingsPanel/PanelContainer/TabContainer/ControlsTab/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SettingsPanel/PanelContainer"]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="SettingsPanel/PanelContainer/HBoxContainer"]
+layout_mode = 2
+text = "Aplicar"
+
+[node name="Button2" type="Button" parent="SettingsPanel/PanelContainer/HBoxContainer"]
+layout_mode = 2
+text = "Voltar"

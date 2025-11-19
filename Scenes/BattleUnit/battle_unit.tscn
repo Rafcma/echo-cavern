@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://dxhl75i6dblqy"]
+[gd_scene load_steps=23 format=3 uid="uid://dxhl75i6dblqy"]
 
 [ext_resource type="Texture2D" uid="uid://bjgvjtpm1bg8j" path="res://assets/sprites/rogues-outline.png" id="1_rimmb"]
 [ext_resource type="Script" uid="uid://ctrdmg4h5ygak" path="res://Scenes/BattleUnit/battle_unit.gd" id="1_ypo87"]
@@ -14,6 +14,7 @@
 [ext_resource type="Script" uid="uid://c4sn8febrpnaa" path="res://custom nodes/target_finder.gd" id="10_uoivf"]
 [ext_resource type="Script" uid="uid://b8avg0o67mv8" path="res://components/attack.gd" id="11_rduek"]
 [ext_resource type="Script" uid="uid://br017kbxir65y" path="res://components/scene_spawner.gd" id="12_7gdar"]
+[ext_resource type="Script" uid="uid://cc7luqkuy5dfs" path="res://components/modifier_handler.gd" id="13_7gdar"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mejfm"]
 size = Vector2(36, 36)
@@ -268,6 +269,11 @@ metadata/_custom_type_script = "uid://b8avg0o67mv8"
 [node name="MeleeAtkSpawner" type="Node" parent="MeleeAttack"]
 script = ExtResource("12_7gdar")
 metadata/_custom_type_script = "uid://br017kbxir65y"
+
+[node name="ModifierHandler" type="Node" parent="."]
+script = ExtResource("13_7gdar")
+modifier_types = Array[int]([0, 1, 2, 3, 4, 5, 6])
+metadata/_custom_type_script = "uid://cc7luqkuy5dfs"
 
 [node name="RangedAttack" type="Node" parent="." node_paths=PackedStringArray("parent", "anchor", "spawn_point", "spawner")]
 script = ExtResource("11_rduek")

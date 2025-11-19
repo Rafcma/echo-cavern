@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dglnxgb8jv8j1"]
+
+[ext_resource type="Script" uid="uid://14yt53c0qeey" path="res://__ui/themes/create_dark_gothic_theme.gd" id="1_4bngg"]
+
+[node name="Node" type="Node"]
+script = ExtResource("1_4bngg")

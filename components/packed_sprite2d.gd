@@ -2,7 +2,7 @@
 class_name PackedSprite2D
 extends Sprite2D
 
-
+#exporta cordenadas pra definir qual unidade do sprite sheet vai ser usada
 @export var coordinates: Vector2i:
 	set(value):
 		coordinates = value
