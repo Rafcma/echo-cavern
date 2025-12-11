@@ -18,12 +18,14 @@ signal enemy_won
 @export var game_area: PlayArea
 @export var game_area_unit_grid: UnitGrid
 @export var battle_unit_grid: UnitGrid
+@export var trait_tracker: TraitTracker
 
 @onready var scene_spawner: SceneSpawner = $SceneSpawner
 
 func _ready() -> void:
 	game_state.changed.connect(_on_game_state_changed)
 
+## pra debug
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("teste1"):
 		var units := get_tree().get_nodes_in_group("player_units")
@@ -44,6 +46,15 @@ func _setup_battle_unit(unit_coord: Vector2i, new_unit: BattleUnit) -> void:
 	new_unit.tree_exited.connect(_on_battle_unit_died)
 	battle_unit_grid.add_unit(unit_coord, new_unit)
 
+func _add_trait_bonuses(new_unit: BattleUnit) -> void:
+	#ve todas as trait que a unit tem
+	for unit_trait: Trait in new_unit.stats.traits:
+		#procura se a trait ta ativa
+		if trait_tracker.active_traits.has(unit_trait):
+			#aplica o bonus com base no numero de unit de uma trait ativos no board
+			var trait_bonus := unit_trait.get_active_bonus(trait_tracker.unique_traits[unit_trait])
+			trait_bonus.apply_bonus(new_unit)
+
 func _clean_up_fight() -> void:
 	get_tree().call_group("player_units", "queue_free")
 	get_tree().call_group("enemy_units", "queue_free")
@@ -60,6 +71,7 @@ func _prepare_fight() -> void:
 		new_unit.stats = unit.stats
 		new_unit.stats.team = UnitStats.Team.PLAYER
 		_setup_battle_unit(unit_coord, new_unit)
+		_add_trait_bonuses(new_unit)
 	
 	for unit_coord: Vector2i in ZOMBIE_TEST_POSITIONS:
 		var new_unit := scene_spawner.spawn_scene(battle_unit_grid) as BattleUnit

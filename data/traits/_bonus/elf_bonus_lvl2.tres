@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ElfBonus" load_steps=4 format=3 uid="uid://reqmvuddbvxs"]
+
+[ext_resource type="Script" uid="uid://cxcmyg8pjbmpv" path="res://components/modifier_value.gd" id="1_snwmf"]
+[ext_resource type="Script" uid="uid://bwt7bk7trc38l" path="res://data/traits/_bonus/elf_bonus.gd" id="2_u74vl"]
+
+[sub_resource type="Resource" id="Resource_snwmf"]
+resource_local_to_scene = true
+script = ExtResource("1_snwmf")
+percent_value = -0.25
+source = "elf_trait"
+metadata/_custom_type_script = "uid://cxcmyg8pjbmpv"
+
+[resource]
+script = ExtResource("2_u74vl")
+modifiers = Dictionary[int, ExtResource("1_snwmf")]({
+2: SubResource("Resource_snwmf")
+})
+metadata/_custom_type_script = "uid://bwt7bk7trc38l"

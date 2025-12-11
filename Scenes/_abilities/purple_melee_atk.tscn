@@ -1,0 +1,142 @@
+[gd_scene load_steps=9 format=3 uid="uid://cxnrj6emux4dw"]
+
+[ext_resource type="Script" uid="uid://djgb5kto3ruig" path="res://Scenes/_abilities/purple_melee_atk.gd" id="1_n5mjm"]
+[ext_resource type="Texture2D" uid="uid://cld74ka7umyw0" path="res://assets/sprites/effects_projectiles/PurpleMeleeAtk1.png" id="2_h544v"]
+[ext_resource type="AudioStream" uid="uid://omaponbuj0gx" path="res://assets/sfx/bjorn_spell.ogg" id="2_k6qce"]
+[ext_resource type="Script" uid="uid://cfooib4a4a4f8" path="res://components/hitbox.gd" id="3_k6qce"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6vsnr"]
+size = Vector2(23, 78)
+
+[sub_resource type="Animation" id="Animation_ii883"]
+resource_name = "attack"
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.6, 0.6), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Attack:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.90000004, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 8, 8]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("HitBox/CollisionShape2D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Attack:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.90000004, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(28, 0), Vector2(28, -2), Vector2(28, -4)]
+}
+
+[sub_resource type="Animation" id="Animation_jjef5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Attack:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("HitBox/CollisionShape2D:disabled")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Attack:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(28, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jful4"]
+_data = {
+&"RESET": SubResource("Animation_jjef5"),
+&"attack": SubResource("Animation_ii883")
+}
+
+[node name="PurpleMeleeAtk" type="Node2D"]
+script = ExtResource("1_n5mjm")
+base_damage_per_tier = Array[int]([5, 7, 10])
+sound = ExtResource("2_k6qce")
+metadata/_custom_type_script = "uid://d0n4t2xfhktug"
+
+[node name="Attack" type="Sprite2D" parent="."]
+position = Vector2(28, 0)
+texture = ExtResource("2_h544v")
+hframes = 9
+
+[node name="HitBox" type="Area2D" parent="."]
+script = ExtResource("3_k6qce")
+metadata/_custom_type_script = "uid://cfooib4a4a4f8"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+position = Vector2(29.5, 0)
+shape = SubResource("RectangleShape2D_6vsnr")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_jful4")
+}

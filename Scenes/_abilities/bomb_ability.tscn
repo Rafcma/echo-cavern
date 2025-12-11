@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://dhh32ibeoys28"]
+
+[ext_resource type="Script" uid="uid://emk7msy2fuqy" path="res://Scenes/_abilities/bomb_ability.gd" id="1_dpqx2"]
+[ext_resource type="AudioStream" uid="uid://omaponbuj0gx" path="res://assets/sfx/bjorn_spell.ogg" id="2_orvjb"]
+
+[node name="BombAbility" type="Node2D"]
+script = ExtResource("1_dpqx2")
+base_damage_per_tier = Array[int]([10, 20, 30])
+sound = ExtResource("2_orvjb")

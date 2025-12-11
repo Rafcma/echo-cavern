@@ -1,8 +1,9 @@
-res://__ui/themes
+res://Scenes/_abilities
 res://Scenes/Menu
+res://data/traits/_bonus
+res://__ui/themes
 res://Scenes/Menu/Menu_v2
 res://Scenes
-res://Scenes/_abilities
 res://Scenes/_projectiles
 D:/Usuario/Desktop/Desenvolvimento - Versões/echo-cavern-version
 res://Scenes/_effects
@@ -19,4 +20,3 @@ res://Scenes/HealthBar
 res://Scenes/AudioPlayer
 res://Scenes/Traits
 res://Scenes/Trait_UI
-res://data/traits

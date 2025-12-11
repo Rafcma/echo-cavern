@@ -172,12 +172,13 @@ metadata/_custom_type_script = "uid://b2ixwuxr2ye5"
 [node name="BufferTimer" type="Timer" parent="UnitCombiner"]
 one_shot = true
 
-[node name="BattleHandler" type="Node" parent="." node_paths=PackedStringArray("game_area", "game_area_unit_grid", "battle_unit_grid")]
+[node name="BattleHandler" type="Node" parent="." node_paths=PackedStringArray("game_area", "game_area_unit_grid", "battle_unit_grid", "trait_tracker")]
 script = ExtResource("17_vrswg")
 game_state = ExtResource("12_d81lm")
 game_area = NodePath("../GameArea")
 game_area_unit_grid = NodePath("../GameArea/ArenaUnitGrid")
 battle_unit_grid = NodePath("../GameArea/BattleUnitGrid")
+trait_tracker = NodePath("../TraitTracker")
 metadata/_custom_type_script = "uid://blfknbnoralf6"
 
 [node name="SceneSpawner" type="Node" parent="BattleHandler"]

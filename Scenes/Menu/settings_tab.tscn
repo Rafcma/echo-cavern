@@ -1,11 +1,17 @@
-[gd_scene load_steps=5 format=3 uid="uid://jg7eybrghcwp"]
+[gd_scene load_steps=9 format=3 uid="uid://jg7eybrghcwp"]
 
 [ext_resource type="StyleBox" uid="uid://c7um5ucxin3pg" path="res://Scenes/Menu/btn_hover_mm.tres" id="1_6plmv"]
-[ext_resource type="Theme" uid="uid://bu5v12ui6s2j3" path="res://__ui/themes/tema_v2.tres" id="1_g5fg2"]
+[ext_resource type="Theme" uid="uid://brdwaropmrkl7" path="res://__ui/themes/tema-v4.tres" id="1_8p5u8"]
+[ext_resource type="Theme" uid="uid://vwy4nir27b1q" path="res://__ui/themes/tema_v3.tres" id="1_g5fg2"]
 [ext_resource type="StyleBox" uid="uid://cr0lswyfntf4h" path="res://Scenes/Menu/btn_main_menu.tres" id="2_g5fg2"]
+[ext_resource type="PackedScene" uid="uid://bn7m0ng84ps4y" path="res://Scenes/Menu/hotkey_rebind_btn.tscn" id="5_88ger"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8p5u8"]
 bg_color = Color(0.09641511, 0.026982142, 0.19676697, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_88ger"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8p5u8"]
 
 [node name="SettingsTab" type="Control"]
 layout_mode = 3
@@ -14,7 +20,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("1_g5fg2")
+theme = ExtResource("1_8p5u8")
 
 [node name="TabContainer" type="TabContainer" parent="."]
 layout_mode = 1
@@ -27,10 +33,12 @@ offset_right = -100.0
 offset_bottom = -50.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_8p5u8")
 tab_alignment = 1
-current_tab = 0
+current_tab = 1
 
 [node name="Volume" type="TabBar" parent="TabContainer"]
+visible = false
 layout_mode = 2
 focus_mode = 0
 theme_override_constants/outline_size = 4
@@ -46,6 +54,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_g5fg2")
 theme_override_constants/margin_left = 24
 theme_override_constants/margin_top = 24
 theme_override_constants/margin_right = 24
@@ -69,7 +78,6 @@ layout_mode = 2
 text = "SFX"
 
 [node name="Atalhos" type="TabBar" parent="TabContainer"]
-visible = false
 layout_mode = 2
 focus_mode = 0
 theme_override_styles/tab_unselected = SubResource("StyleBoxFlat_8p5u8")
@@ -89,26 +97,41 @@ theme_override_constants/margin_top = 24
 theme_override_constants/margin_right = 24
 theme_override_constants/margin_bottom = 24
 
-[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Atalhos/MarginContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Atalhos/MarginContainer"]
 layout_mode = 2
-theme_override_constants/separation = 32
-alignment = 1
 
-[node name="Label" type="Label" parent="TabContainer/Atalhos/MarginContainer/VBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Atalhos/MarginContainer/ScrollContainer"]
 layout_mode = 2
-text = "Vender"
+theme_override_constants/separation = 46
 
-[node name="Label2" type="Label" parent="TabContainer/Atalhos/MarginContainer/VBoxContainer"]
+[node name="HSeparator3" type="HSeparator" parent="TabContainer/Atalhos/MarginContainer/ScrollContainer/VBoxContainer"]
 layout_mode = 2
-text = "Rodar"
+theme_override_constants/separation = 0
+theme_override_styles/separator = SubResource("StyleBoxEmpty_88ger")
 
-[node name="Label3" type="Label" parent="TabContainer/Atalhos/MarginContainer/VBoxContainer"]
+[node name="HotkeyRebindBtn" parent="TabContainer/Atalhos/MarginContainer/ScrollContainer/VBoxContainer" instance=ExtResource("5_88ger")]
 layout_mode = 2
-text = "EXP"
+action_name = "pause"
 
-[node name="Label4" type="Label" parent="TabContainer/Atalhos/MarginContainer/VBoxContainer"]
+[node name="HotkeyRebindBtn2" parent="TabContainer/Atalhos/MarginContainer/ScrollContainer/VBoxContainer" instance=ExtResource("5_88ger")]
 layout_mode = 2
-text = "Pausar"
+action_name = "reroll"
+
+[node name="HotkeyRebindBtn3" parent="TabContainer/Atalhos/MarginContainer/ScrollContainer/VBoxContainer" instance=ExtResource("5_88ger")]
+layout_mode = 2
+action_name = "buy_exp"
+
+[node name="HotkeyRebindBtn4" parent="TabContainer/Atalhos/MarginContainer/ScrollContainer/VBoxContainer" instance=ExtResource("5_88ger")]
+layout_mode = 2
+
+[node name="HotkeyRebindBtn5" parent="TabContainer/Atalhos/MarginContainer/ScrollContainer/VBoxContainer" instance=ExtResource("5_88ger")]
+layout_mode = 2
+action_name = "combination_menu"
+
+[node name="HSeparator2" type="HSeparator" parent="TabContainer/Atalhos/MarginContainer/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+theme_override_styles/separator = SubResource("StyleBoxEmpty_8p5u8")
 
 [node name="Acessibilidade" type="TabBar" parent="TabContainer"]
 visible = false

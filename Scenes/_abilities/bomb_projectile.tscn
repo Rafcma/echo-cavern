@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://dbjd663ofhlmu"]
+
+[ext_resource type="Script" uid="uid://cspt2axbfx3ts" path="res://Scenes/_abilities/bomb_projectile_ec.gd" id="1_vo4sq"]
+[ext_resource type="Texture2D" uid="uid://cmum5162a6xii" path="res://assets/icons/refresh-gray.png" id="3_mxw55"]
+[ext_resource type="Script" uid="uid://cfooib4a4a4f8" path="res://components/hitbox.gd" id="3_q8lns"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_exd1n"]
+radius = 8.0
+
+[node name="BombProjectile" type="Node2D"]
+script = ExtResource("1_vo4sq")
+speed = 100
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.31968465, 0.3159602)
+texture = ExtResource("3_mxw55")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+
+[node name="HitBox" type="Area2D" parent="."]
+script = ExtResource("3_q8lns")
+metadata/_custom_type_script = "uid://cfooib4a4a4f8"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+shape = SubResource("CircleShape2D_exd1n")

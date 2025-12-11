@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="UnitStats" load_steps=12 format=3 uid="uid://cg4sjiq7kav1e"]
+
+[ext_resource type="PackedScene" uid="uid://cxnrj6emux4dw" path="res://Scenes/_abilities/purple_melee_atk.tscn" id="1_g5dqx"]
+[ext_resource type="AudioStream" uid="uid://eyjx57qspqgj" path="res://assets/sfx/bjorn_1.ogg" id="2_g5dqx"]
+[ext_resource type="AudioStream" uid="uid://y2xuakbipa65" path="res://assets/sfx/bjorn_2.ogg" id="3_n2u3h"]
+[ext_resource type="AudioStream" uid="uid://bdseh6x313gqd" path="res://assets/sfx/bjorn_3.ogg" id="4_6gomq"]
+[ext_resource type="AudioStream" uid="uid://ookfpdkg1k3v" path="res://assets/sfx/bjorn_4.ogg" id="5_ofbuu"]
+[ext_resource type="PackedScene" uid="uid://bp7smoftylk03" path="res://Scenes/_effects/attack_effect.tscn" id="6_bssg4"]
+[ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="7_pe4b2"]
+[ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="8_vxmn6"]
+[ext_resource type="Resource" uid="uid://bdss4haa0udug" path="res://data/traits/demon.tres" id="9_n2u3h"]
+[ext_resource type="Resource" uid="uid://tjbore23klo4" path="res://data/traits/wizard.tres" id="10_6gomq"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_pci7y"]
+random_pitch = 1.2
+streams_count = 4
+stream_0/stream = ExtResource("2_g5dqx")
+stream_1/stream = ExtResource("3_n2u3h")
+stream_2/stream = ExtResource("4_6gomq")
+stream_3/stream = ExtResource("5_ofbuu")
+
+[resource]
+script = ExtResource("7_pe4b2")
+name = "Lylac"
+rarity = 1
+gold_cost = 4
+traits = Array[ExtResource("8_vxmn6")]([ExtResource("9_n2u3h"), ExtResource("10_6gomq")])
+skin_coordinates = Vector2i(2, 2)
+max_health = Array[int]([100, 130, 170])
+max_mana = 60
+starting_mana = 25
+attack_damage = Array[int]([4, 6, 9])
+ability_power = 5
+attack_speed = 0.75
+attack_range = 1
+melee_attack = ExtResource("6_bssg4")
+ability = ExtResource("1_g5dqx")
+auto_attack_sound = SubResource("AudioStreamRandomizer_pci7y")
+metadata/_custom_type_script = "uid://chxgtcdge7max"

@@ -1,3 +1,5 @@
+VikingBonus
+ElfBonus
 UnitStats
 GameState
 Trait

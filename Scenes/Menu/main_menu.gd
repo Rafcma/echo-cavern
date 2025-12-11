@@ -6,7 +6,7 @@ extends Control
 @onready var quit_btn: Button = $MarginContainer/HBoxContainer/VBoxContainer/QuitBtn
 @onready var margin_container: MarginContainer = $MarginContainer
 @onready var options_main_menu: OptionsMainMenu = $OptionsMainMenu
-@onready var torch_anim_player: AnimationPlayer = $Tocha1/AnimationPlayer
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 @export var start_level = preload("res://Scenes/Arena/arena.tscn") as PackedScene
 @export var menu_music_stream: AudioStream
@@ -14,7 +14,7 @@ extends Control
 func _ready() -> void:
 	handle_connecting_signals()
 	MusicPlayer.play(menu_music_stream)
-	torch_anim_player.play("idle_torch")
+	animation_player.play("title_animation")
 
 func _on_start_btn_pressed() -> void:
 	MusicPlayer.stop()
