@@ -1,8 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://d68dvf33q2ln"]
+[gd_scene load_steps=4 format=3 uid="uid://d68dvf33q2ln"]
 
 [ext_resource type="Theme" uid="uid://brdwaropmrkl7" path="res://__ui/themes/tema-v4.tres" id="1_6b6uw"]
 [ext_resource type="Script" uid="uid://cojt33hkgrajl" path="res://Scenes/Menu/options_main_menu.gd" id="1_ixkpe"]
-[ext_resource type="FontFile" uid="uid://wqfms7k4ykv2" path="res://assets/font/abaddon_bold.ttf" id="1_o6mx4"]
 [ext_resource type="PackedScene" uid="uid://jg7eybrghcwp" path="res://Scenes/Menu/settings_tab.tscn" id="3_k4p5r"]
 
 [node name="OptionsMainMenu" type="Control"]
@@ -39,9 +38,8 @@ theme_override_constants/shadow_offset_x = 4
 theme_override_constants/shadow_offset_y = 4
 theme_override_constants/outline_size = 4
 theme_override_constants/shadow_outline_size = 5
-theme_override_fonts/font = ExtResource("1_o6mx4")
-theme_override_font_sizes/font_size = 32
-text = "Configurações"
+theme_override_font_sizes/font_size = 22
+text = "Configs"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -57,4 +55,5 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 8
 focus_mode = 0
+theme_override_font_sizes/font_size = 11
 text = "Voltar"

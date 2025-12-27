@@ -1,7 +1,8 @@
-[gd_resource type="Resource" script_class="UnitStats" load_steps=6 format=3 uid="uid://chrr5mtmc81yn"]
+[gd_resource type="Resource" script_class="UnitStats" load_steps=7 format=3 uid="uid://chrr5mtmc81yn"]
 
 [ext_resource type="Script" uid="uid://chxgtcdge7max" path="res://data/units/units_stats.gd" id="1_c36mw"]
 [ext_resource type="PackedScene" uid="uid://bp7smoftylk03" path="res://Scenes/_effects/attack_effect.tscn" id="1_cl537"]
+[ext_resource type="PackedScene" uid="uid://bjjlu2llk27bw" path="res://Scenes/_abilities/shuriken_ability.tscn" id="1_xhmjc"]
 [ext_resource type="Script" uid="uid://bge2asgewfbs7" path="res://data/traits/trait.gd" id="2_wa0r5"]
 [ext_resource type="Resource" uid="uid://dbogkvqwytoc5" path="res://data/traits/human.tres" id="3_cl537"]
 [ext_resource type="Resource" uid="uid://bon7ps5yc5idj" path="res://data/traits/duelist.tres" id="4_xhmjc"]
@@ -11,19 +12,13 @@ script = ExtResource("1_c36mw")
 name = "Hanzo"
 rarity = 2
 gold_cost = 3
-tier = 1
 traits = Array[ExtResource("2_wa0r5")]([ExtResource("3_cl537"), ExtResource("4_xhmjc")])
-pool_count = 5
 skin_coordinates = Vector2i(4, 2)
-team = 0
-max_health = Array[int]([])
-max_mana = 0
-starting_mana = 0
-attack_damage = Array[int]([])
-ability_power = 0
-attack_speed = 0.0
-armor = 0
-magic_resist = 0
-attack_range = 0
+max_health = Array[int]([30, 40, 55])
+max_mana = 30
+attack_damage = Array[int]([5, 8, 12])
+attack_speed = 1.0
+attack_range = 1
 melee_attack = ExtResource("1_cl537")
+ability = ExtResource("1_xhmjc")
 metadata/_custom_type_script = "uid://chxgtcdge7max"

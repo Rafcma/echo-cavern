@@ -1,15 +1,14 @@
-[gd_scene load_steps=13 format=3 uid="uid://7odo4ui55xc"]
+[gd_scene load_steps=15 format=3 uid="uid://7odo4ui55xc"]
 
 [ext_resource type="Material" uid="uid://bb8m5fhpi4wqn" path="res://assets/shaders/2d_outline_shader.tres" id="1_ddl06"]
 [ext_resource type="Script" uid="uid://cedtww4yxuw8e" path="res://Scenes/Portal/sell_portal.gd" id="1_ps1pd"]
-[ext_resource type="Texture2D" uid="uid://b1ro1ssup7dcp" path="res://assets/sprites/tiles.png" id="2_t5woa"]
 [ext_resource type="Resource" uid="uid://07o77348c2pe" path="res://data/unit_pool/unit_pool.tres" id="2_tkte8"]
 [ext_resource type="Script" uid="uid://b7bl3nun7j84k" path="res://components/outline_highlighter.gd" id="3_ejxmx"]
 [ext_resource type="Resource" uid="uid://cqvupu5lv1vrp" path="res://data/player/player_stats.tres" id="3_f81ub"]
 [ext_resource type="Theme" uid="uid://dfwyixi7xkn7k" path="res://assets/theme/game_theme.tres" id="4_ejxmx"]
 [ext_resource type="AudioStream" uid="uid://p1b7rsqtf0cc" path="res://assets/sfx/sell.ogg" id="4_f81ub"]
+[ext_resource type="Texture2D" uid="uid://x50wibjw6mks" path="res://assets/sprites/new_portal.png" id="6_0bf3f"]
 [ext_resource type="Texture2D" uid="uid://uprkqdmiyl7r" path="res://assets/sprites/coin.png" id="6_ps1pd"]
-[ext_resource type="Script" uid="uid://bqfkki7vj3f8y" path="res://components/flip_sprite.gd" id="10_0bf3f"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ps1pd"]
 radius = 20.0
@@ -17,6 +16,69 @@ radius = 20.0
 [sub_resource type="LabelSettings" id="LabelSettings_stsw5"]
 shadow_size = 2
 shadow_color = Color(0, 0, 0, 0.690196)
+
+[sub_resource type="Animation" id="Animation_4eia1"]
+resource_name = "spin"
+length = 0.5
+loop_mode = 1
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visuals/Sprite2D:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.1, 1.1)]
+}
+
+[sub_resource type="Animation" id="Animation_amknx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visuals/Sprite2D:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vedc4"]
+_data = {
+&"RESET": SubResource("Animation_amknx"),
+&"spin": SubResource("Animation_4eia1")
+}
 
 [node name="SellPortal" type="Area2D"]
 script = ExtResource("1_ps1pd")
@@ -29,9 +91,8 @@ material = ExtResource("1_ddl06")
 
 [node name="Sprite2D" type="Sprite2D" parent="Visuals"]
 position = Vector2(16, 16)
-texture = ExtResource("2_t5woa")
-region_enabled = true
-region_rect = Rect2(192, 544, 32, 32)
+texture = ExtResource("6_0bf3f")
+hframes = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 visible = false
@@ -77,10 +138,10 @@ texture = ExtResource("6_ps1pd")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="FlipSprite" type="Node" parent="." node_paths=PackedStringArray("sprite")]
-script = ExtResource("10_0bf3f")
-sprite = NodePath("../Visuals/Sprite2D")
-metadata/_custom_type_script = "uid://bqfkki7vj3f8y"
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_vedc4")
+}
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="area_exited" from="." to="." method="_on_area_exited"]

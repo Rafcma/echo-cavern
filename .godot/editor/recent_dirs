@@ -1,3 +1,5 @@
+res://assets/sprites/UI-Menu
+res://data/items
 res://Scenes/_abilities
 res://Scenes/Menu
 res://data/traits/_bonus
@@ -18,5 +20,3 @@ res://data/game_state
 res://Scenes/ManaBar
 res://Scenes/HealthBar
 res://Scenes/AudioPlayer
-res://Scenes/Traits
-res://Scenes/Trait_UI

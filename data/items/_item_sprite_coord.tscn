@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://bj3gq085xtne1"]
+
+[ext_resource type="Texture2D" uid="uid://doqbk3auswj1h" path="res://assets/sprites/item_sprite/item_sprites.png" id="1_l6bt1"]
+[ext_resource type="Script" uid="uid://bpfvys3yg0516" path="res://components/packed_sprite2d.gd" id="2_qu000"]
+
+[node name="_item_sprite_coord" type="Sprite2D"]
+texture = ExtResource("1_l6bt1")
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 32)
+script = ExtResource("2_qu000")
+metadata/_custom_type_script = "uid://bpfvys3yg0516"

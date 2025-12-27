@@ -1,3 +1,9 @@
+PackedSprite2D
+Arena
+AnimatedSprite2D
+GPUParticles2D
+Node2D
+Node
 AnimationPlayer
 CollisionShape2D
 HitBox
@@ -7,8 +13,3 @@ HotKeyRebindBtn
 Button
 VSeparator
 Label
-HBoxContainer
-HSeparator
-VBoxContainer
-ScrollContainer
-Node

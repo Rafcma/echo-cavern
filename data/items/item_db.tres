@@ -1,0 +1,67 @@
+[gd_resource type="Resource" script_class="ItemDB" load_steps=17 format=3 uid="uid://bucbxu2tg4bad"]
+
+[ext_resource type="Script" uid="uid://ir0lr71eafk5" path="res://data/items/item_recipe.gd" id="1_j0gvu"]
+[ext_resource type="Resource" uid="uid://dekv2lvv10aeb" path="res://data/items/gem_ring.tres" id="2_1cc5a"]
+[ext_resource type="Script" uid="uid://cho878ujtwgx3" path="res://data/items/item_db.gd" id="2_rbtw8"]
+[ext_resource type="Resource" uid="uid://c77bxwx4mdmw2" path="res://data/items/ring.tres" id="3_gmdrr"]
+[ext_resource type="Resource" uid="uid://bua7h8xru2i4s" path="res://data/items/gem.tres" id="4_50vly"]
+[ext_resource type="Resource" uid="uid://bokdvckqg5kx7" path="res://data/items/glove.tres" id="5_3c0jo"]
+[ext_resource type="Resource" uid="uid://b2lsqe4le33q3" path="res://data/items/dagger.tres" id="6_65t8j"]
+
+[sub_resource type="Resource" id="Resource_08acy"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("3_gmdrr")
+source_item_2 = ExtResource("4_50vly")
+result = ExtResource("2_1cc5a")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[sub_resource type="Resource" id="Resource_b2bp3"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("3_gmdrr")
+source_item_2 = ExtResource("3_gmdrr")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[sub_resource type="Resource" id="Resource_deo3c"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("3_gmdrr")
+source_item_2 = ExtResource("5_3c0jo")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[sub_resource type="Resource" id="Resource_u6g05"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("3_gmdrr")
+source_item_2 = ExtResource("6_65t8j")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[sub_resource type="Resource" id="Resource_l7kx7"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("3_gmdrr")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[sub_resource type="Resource" id="Resource_6rqr8"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("3_gmdrr")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[sub_resource type="Resource" id="Resource_50vly"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("5_3c0jo")
+source_item_2 = ExtResource("5_3c0jo")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[sub_resource type="Resource" id="Resource_3c0jo"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("5_3c0jo")
+source_item_2 = ExtResource("6_65t8j")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[sub_resource type="Resource" id="Resource_65t8j"]
+script = ExtResource("1_j0gvu")
+source_item_1 = ExtResource("5_3c0jo")
+source_item_2 = ExtResource("4_50vly")
+metadata/_custom_type_script = "uid://ir0lr71eafk5"
+
+[resource]
+script = ExtResource("2_rbtw8")
+recipes = Array[ExtResource("1_j0gvu")]([SubResource("Resource_08acy"), SubResource("Resource_b2bp3"), SubResource("Resource_deo3c"), SubResource("Resource_u6g05"), SubResource("Resource_l7kx7"), SubResource("Resource_6rqr8"), SubResource("Resource_50vly"), SubResource("Resource_3c0jo"), SubResource("Resource_65t8j")])
+metadata/_custom_type_script = "uid://cho878ujtwgx3"

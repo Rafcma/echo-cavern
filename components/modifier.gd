@@ -35,7 +35,7 @@ func get_value(source: String) -> ModifierValue:
 
 func add_new_value(value: ModifierValue) -> void:
 	var modifier_value := get_value(value.source)
-	#checa se existe o valor
+	#checa se existe o modificador
 	# se nn existe duplica e coloca no array
 	if not modifier_value:
 		values.append(value.duplicate())

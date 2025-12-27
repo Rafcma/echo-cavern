@@ -1,2 +1,2 @@
 # echo-cavern
-Game 2D -GODOT4
+Jogo de Turnos Inspirado em TFT, desenvolvido sem fins lucrativos - GODOT 4

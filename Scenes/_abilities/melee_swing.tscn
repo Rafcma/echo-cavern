@@ -164,7 +164,6 @@ hframes = 2
 frame = 1
 
 [node name="HitBox" type="Area2D" parent="."]
-visible = false
 position = Vector2(-34, -37)
 script = ExtResource("4_v58nk")
 metadata/_custom_type_script = "uid://cfooib4a4a4f8"

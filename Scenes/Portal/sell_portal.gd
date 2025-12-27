@@ -8,7 +8,7 @@ extends Area2D
 @onready var outline_highlighter: OutlineHighlighter = $OutlineHighlighter
 @onready var gold: HBoxContainer = %Gold
 @onready var gold_label: Label = %GoldLabel
-@onready var flip_sprite: FlipSprite = $FlipSprite
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 # personagem que vai ser vendido
 var current_unit: Unit
@@ -22,8 +22,6 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if not current_unit:
 		return
-	
-	flip_sprite.flip_sprite_towards(current_unit.global_position)
 
 func setup_unit(unit: Unit) -> void:
 	unit.drag_and_drop.dropped.connect(_on_unit_dropped.bind(unit))
@@ -45,6 +43,7 @@ func _on_unit_dropped(_starting_position: Vector2, unit: Unit) -> void:
 func _on_area_entered(unit: Unit) -> void:
 	current_unit = unit
 	outline_highlighter.highlight()
+	animation_player.play("spin")
 	gold_label.text = str(unit.stats.get_gold_value())
 	gold.show()
 
@@ -53,4 +52,5 @@ func _on_area_exited(unit: Unit) -> void:
 		current_unit = null
 	
 	outline_highlighter.clear_highlight()
+	animation_player.stop()
 	gold.hide()

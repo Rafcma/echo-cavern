@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://b2lsqe4le33q3"]
+
+[ext_resource type="Script" uid="uid://cxcmyg8pjbmpv" path="res://components/modifier_value.gd" id="1_jpf71"]
+[ext_resource type="Script" uid="uid://bro1sh1wlx5v7" path="res://data/items/item.gd" id="2_25ttc"]
+
+[sub_resource type="Resource" id="Resource_jpf71"]
+resource_local_to_scene = true
+script = ExtResource("1_jpf71")
+type = 1
+flat_value = 4
+metadata/_custom_type_script = "uid://cxcmyg8pjbmpv"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_25ttc")
+name = "Adaga"
+id = &"dagger"
+description = "+4 Dano Físico"
+component = true
+sprite_coordinates = Vector2i(4, 0)
+modifiers = Dictionary[int, ExtResource("1_jpf71")]({
+3: SubResource("Resource_jpf71")
+})
+metadata/_custom_type_script = "uid://bro1sh1wlx5v7"

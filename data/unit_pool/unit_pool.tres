@@ -17,7 +17,7 @@
 [ext_resource type="Resource" uid="uid://cgev444boucsh" path="res://data/units/Goghor.tres" id="14_e2h7o"]
 [ext_resource type="Resource" uid="uid://obsotc8qe6yf" path="res://data/units/Aiijar.tres" id="15_r11hk"]
 [ext_resource type="Resource" uid="uid://3s0gpu1yro3" path="res://data/units/Fohhun.tres" id="16_xmolm"]
-[ext_resource type="Resource" uid="uid://bfmyt6o26xe1" path="res://data/units/Athnan.tres" id="17_hy4dy"]
+[ext_resource type="Resource" uid="uid://bfmyt6o26xe1" path="res://data/units/Nanan.tres" id="17_hy4dy"]
 [ext_resource type="Resource" uid="uid://cg4sjiq7kav1e" path="res://data/units/Lylac.tres" id="18_e2h7o"]
 
 [resource]

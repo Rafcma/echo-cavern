@@ -1,13 +1,147 @@
-[gd_scene load_steps=13 format=3 uid="uid://dkcu11m70uxpw"]
+[gd_scene load_steps=32 format=3 uid="uid://dkcu11m70uxpw"]
 
 [ext_resource type="Script" uid="uid://cjvo1nusmpflf" path="res://Scenes/Menu/main_menu.gd" id="1_ab7fb"]
-[ext_resource type="FontFile" uid="uid://wqfms7k4ykv2" path="res://assets/font/abaddon_bold.ttf" id="1_bkwd7"]
 [ext_resource type="AudioStream" uid="uid://i7xfuhljgloo" path="res://assets/music/Menu-OST-C.ogg" id="2_gpijq"]
 [ext_resource type="Texture2D" uid="uid://o7ncg3w5m8bg" path="res://assets/sprites/UI-Menu/menu-bg_v1.png" id="3_17gaq"]
 [ext_resource type="Theme" uid="uid://brdwaropmrkl7" path="res://__ui/themes/tema-v4.tres" id="4_17gaq"]
 [ext_resource type="Texture2D" uid="uid://dph0bhigucbxd" path="res://assets/sprites/UI-Menu/title_menu_vert-Sheet.png" id="5_17gaq"]
 [ext_resource type="PackedScene" uid="uid://d68dvf33q2ln" path="res://Scenes/Menu/options_main_menu.tscn" id="7_pn3xf"]
 [ext_resource type="Texture2D" uid="uid://cxhmum8m56y2p" path="res://assets/sprites/UI-Menu/torch_animated.png" id="8_17gaq"]
+[ext_resource type="Texture2D" uid="uid://kicghk34guj1" path="res://assets/sprites/UI-Menu/signature_small_sheet.png" id="9_1di0l"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_17gaq"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(0, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1di0l"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(180, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w1xia"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(360, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nbh3q"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(540, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4qbh4"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(720, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ko7u"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(900, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jqrnd"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(1080, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2sy2r"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(1260, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygblk"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(1440, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cbedn"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(1620, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7sb5i"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(1800, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmiel"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(1980, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qf5q3"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(2160, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_egyys"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(2340, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdmmi"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(2520, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_btwdk"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(2700, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4dd87"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(2880, 0, 180, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wyf5o"]
+atlas = ExtResource("9_1di0l")
+region = Rect2(3060, 0, 180, 120)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b801w"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_17gaq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1di0l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w1xia")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nbh3q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4qbh4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ko7u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jqrnd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2sy2r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygblk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbedn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7sb5i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmiel")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qf5q3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_egyys")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cdmmi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_btwdk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4dd87")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wyf5o")
+}],
+"loop": true,
+"name": &"signature",
+"speed": 10.0
+}]
 
 [sub_resource type="Animation" id="Animation_w1xia"]
 length = 0.001
@@ -110,6 +244,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
+theme = ExtResource("4_17gaq")
 script = ExtResource("1_ab7fb")
 menu_music_stream = ExtResource("2_gpijq")
 metadata/_edit_use_anchors_ = true
@@ -146,6 +281,14 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 16
 
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MarginContainer/HBoxContainer"]
+self_modulate = Color(0.82606, 0.82606006, 0.82606, 1)
+position = Vector2(281, 280)
+sprite_frames = SubResource("SpriteFrames_b801w")
+animation = &"signature"
+autoplay = "signature"
+frame_progress = 0.4410252
+
 [node name="Sprite2D" type="Sprite2D" parent="MarginContainer/HBoxContainer"]
 position = Vector2(51, 41)
 scale = Vector2(0.5, 0.5)
@@ -168,9 +311,6 @@ layout_mode = 2
 [node name="Separator6" type="Control" parent="MarginContainer/HBoxContainer/VBoxContainer"]
 layout_mode = 2
 
-[node name="Separator4" type="Control" parent="MarginContainer/HBoxContainer/VBoxContainer"]
-layout_mode = 2
-
 [node name="StartBtn" type="Button" parent="MarginContainer/HBoxContainer/VBoxContainer"]
 custom_minimum_size = Vector2(100, 30)
 layout_mode = 2
@@ -185,7 +325,6 @@ layout_mode = 2
 size_flags_horizontal = 4
 focus_mode = 0
 theme = ExtResource("4_17gaq")
-theme_override_fonts/font = ExtResource("1_bkwd7")
 text = "Config"
 
 [node name="QuitBtn" type="Button" parent="MarginContainer/HBoxContainer/VBoxContainer"]
@@ -194,7 +333,6 @@ layout_mode = 2
 size_flags_horizontal = 4
 focus_mode = 0
 theme = ExtResource("4_17gaq")
-theme_override_fonts/font = ExtResource("1_bkwd7")
 text = "Sair"
 
 [node name="OptionsMainMenu" parent="." instance=ExtResource("7_pn3xf")]

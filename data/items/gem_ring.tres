@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="Item" load_steps=5 format=3 uid="uid://dekv2lvv10aeb"]
+
+[ext_resource type="Script" uid="uid://cxcmyg8pjbmpv" path="res://components/modifier_value.gd" id="1_jeo0y"]
+[ext_resource type="Script" uid="uid://bro1sh1wlx5v7" path="res://data/items/item.gd" id="2_x4bdk"]
+
+[sub_resource type="Resource" id="Resource_x4bdk"]
+resource_local_to_scene = true
+script = ExtResource("1_jeo0y")
+type = 1
+flat_value = 6
+metadata/_custom_type_script = "uid://cxcmyg8pjbmpv"
+
+[sub_resource type="Resource" id="Resource_jeo0y"]
+resource_local_to_scene = true
+script = ExtResource("1_jeo0y")
+type = 1
+flat_value = 8
+metadata/_custom_type_script = "uid://cxcmyg8pjbmpv"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_x4bdk")
+name = "Anel Da Chama"
+id = &"gem_ring"
+description = "+8 Dano de Habilidade
++4 Vida Máxima
+Inicio do Turno: Dispara uma bola de fogo em um inimigo aleatório"
+sprite_coordinates = Vector2i(2, 0)
+modifiers = Dictionary[int, ExtResource("1_jeo0y")]({
+0: SubResource("Resource_x4bdk"),
+4: SubResource("Resource_jeo0y")
+})
+metadata/_custom_type_script = "uid://bro1sh1wlx5v7"

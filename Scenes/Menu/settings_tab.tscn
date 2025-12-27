@@ -1,8 +1,7 @@
-[gd_scene load_steps=9 format=3 uid="uid://jg7eybrghcwp"]
+[gd_scene load_steps=8 format=3 uid="uid://jg7eybrghcwp"]
 
 [ext_resource type="StyleBox" uid="uid://c7um5ucxin3pg" path="res://Scenes/Menu/btn_hover_mm.tres" id="1_6plmv"]
 [ext_resource type="Theme" uid="uid://brdwaropmrkl7" path="res://__ui/themes/tema-v4.tres" id="1_8p5u8"]
-[ext_resource type="Theme" uid="uid://vwy4nir27b1q" path="res://__ui/themes/tema_v3.tres" id="1_g5fg2"]
 [ext_resource type="StyleBox" uid="uid://cr0lswyfntf4h" path="res://Scenes/Menu/btn_main_menu.tres" id="2_g5fg2"]
 [ext_resource type="PackedScene" uid="uid://bn7m0ng84ps4y" path="res://Scenes/Menu/hotkey_rebind_btn.tscn" id="5_88ger"]
 
@@ -35,12 +34,13 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_8p5u8")
 tab_alignment = 1
-current_tab = 1
+current_tab = 0
 
 [node name="Volume" type="TabBar" parent="TabContainer"]
-visible = false
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 focus_mode = 0
+theme = ExtResource("1_8p5u8")
 theme_override_constants/outline_size = 4
 theme_override_styles/tab_unselected = SubResource("StyleBoxFlat_8p5u8")
 theme_override_styles/tab_hovered = ExtResource("1_6plmv")
@@ -54,7 +54,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("1_g5fg2")
 theme_override_constants/margin_left = 24
 theme_override_constants/margin_top = 24
 theme_override_constants/margin_right = 24
@@ -78,6 +77,8 @@ layout_mode = 2
 text = "SFX"
 
 [node name="Atalhos" type="TabBar" parent="TabContainer"]
+visible = false
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 focus_mode = 0
 theme_override_styles/tab_unselected = SubResource("StyleBoxFlat_8p5u8")
@@ -133,8 +134,9 @@ layout_mode = 2
 theme_override_constants/separation = 8
 theme_override_styles/separator = SubResource("StyleBoxEmpty_8p5u8")
 
-[node name="Acessibilidade" type="TabBar" parent="TabContainer"]
+[node name="Extras" type="TabBar" parent="TabContainer"]
 visible = false
+custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 focus_mode = 0
 theme_override_styles/tab_unselected = SubResource("StyleBoxFlat_8p5u8")
@@ -142,7 +144,7 @@ theme_override_styles/tab_hovered = ExtResource("1_6plmv")
 theme_override_styles/tab_selected = ExtResource("2_g5fg2")
 metadata/_tab_index = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="TabContainer/Acessibilidade"]
+[node name="MarginContainer" type="MarginContainer" parent="TabContainer/Extras"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -154,23 +156,23 @@ theme_override_constants/margin_top = 24
 theme_override_constants/margin_right = 24
 theme_override_constants/margin_bottom = 24
 
-[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Acessibilidade/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Extras/MarginContainer"]
 layout_mode = 2
 theme_override_constants/separation = 32
 alignment = 1
 
-[node name="Label" type="Label" parent="TabContainer/Acessibilidade/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="TabContainer/Extras/MarginContainer/VBoxContainer"]
 layout_mode = 2
 text = "AC1"
 
-[node name="Label2" type="Label" parent="TabContainer/Acessibilidade/MarginContainer/VBoxContainer"]
+[node name="Label2" type="Label" parent="TabContainer/Extras/MarginContainer/VBoxContainer"]
 layout_mode = 2
 text = "AC2"
 
-[node name="Label3" type="Label" parent="TabContainer/Acessibilidade/MarginContainer/VBoxContainer"]
+[node name="Label3" type="Label" parent="TabContainer/Extras/MarginContainer/VBoxContainer"]
 layout_mode = 2
 text = "AC3"
 
-[node name="Label4" type="Label" parent="TabContainer/Acessibilidade/MarginContainer/VBoxContainer"]
+[node name="Label4" type="Label" parent="TabContainer/Extras/MarginContainer/VBoxContainer"]
 layout_mode = 2
 text = "AC4"

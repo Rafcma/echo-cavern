@@ -22,7 +22,7 @@ stream_3/stream = ExtResource("5_ofbuu")
 [resource]
 script = ExtResource("7_pe4b2")
 name = "Lylac"
-rarity = 1
+rarity = 2
 gold_cost = 4
 traits = Array[ExtResource("8_vxmn6")]([ExtResource("9_n2u3h"), ExtResource("10_6gomq")])
 skin_coordinates = Vector2i(2, 2)

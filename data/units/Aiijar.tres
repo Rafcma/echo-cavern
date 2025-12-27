@@ -22,6 +22,7 @@ traits = Array[ExtResource("2_d21hg")]([ExtResource("4_ct5yc"), ExtResource("3_d
 skin_coordinates = Vector2i(2, 0)
 max_health = Array[int]([8, 12, 18])
 max_mana = 30
+starting_mana = 10
 attack_damage = Array[int]([2, 3, 4])
 attack_speed = 0.7
 attack_range = 5

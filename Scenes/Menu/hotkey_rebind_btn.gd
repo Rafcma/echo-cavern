@@ -20,7 +20,7 @@ func _ready() -> void:
 func set_action_name() -> void:
 	match action_name:
 		"quick_sell":
-			label.text = "Venda Rápida"
+			label.text = "Vender Unit"
 		"buy_exp":
 			label.text = "Comprar EXP"
 		"reroll":

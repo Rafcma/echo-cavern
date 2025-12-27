@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="Item" load_steps=5 format=3 uid="uid://bsgxpsga25kty"]
+
+[ext_resource type="Script" uid="uid://cxcmyg8pjbmpv" path="res://components/modifier_value.gd" id="1_lrel4"]
+[ext_resource type="Script" uid="uid://bro1sh1wlx5v7" path="res://data/items/item.gd" id="2_0qfd6"]
+
+[sub_resource type="Resource" id="Resource_lrel4"]
+resource_local_to_scene = true
+script = ExtResource("1_lrel4")
+type = 1
+flat_value = 2
+metadata/_custom_type_script = "uid://cxcmyg8pjbmpv"
+
+[sub_resource type="Resource" id="Resource_0qfd6"]
+resource_local_to_scene = true
+script = ExtResource("1_lrel4")
+type = 1
+flat_value = 2
+metadata/_custom_type_script = "uid://cxcmyg8pjbmpv"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("2_0qfd6")
+name = "Bracelete"
+id = &"bracelet"
+description = "+2 Armadura
++2 Resistencia Magica"
+component = true
+modifiers = Dictionary[int, ExtResource("1_lrel4")]({
+5: SubResource("Resource_lrel4"),
+6: SubResource("Resource_0qfd6")
+})
+metadata/_custom_type_script = "uid://bro1sh1wlx5v7"
