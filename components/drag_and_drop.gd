@@ -20,17 +20,20 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if dragging and target:
 		target.global_position = target.get_global_mouse_position() + offset
-	
+
+
 func _input(event: InputEvent) -> void:
 	if dragging and event.is_action_pressed("cancel_drag"):
 		_cancel_dragging()
 	elif dragging and event.is_action_released("select"):
 		_drop()
 
+
 func _end_dragging() -> void:
 	dragging = false
 	target.remove_from_group("dragging")
 	target.z_index = 0
+
 
 # se não tiver posicao pra colocar emite o sinal da posicao inicial
 func _cancel_dragging() -> void:
@@ -46,11 +49,13 @@ func _start_dragging() -> void:
 	target.z_index = 99
 	offset = target.global_position - target.get_global_mouse_position()
 	drag_started.emit()
-	
+
+
 func _drop() -> void:
 	_end_dragging()
 	dropped.emit(starting_position)
-	
+
+
 func _on_target_input_event(_viewport: Node, event: InputEvent) -> void:
 	if not enabled:
 		return
@@ -62,5 +67,3 @@ func _on_target_input_event(_viewport: Node, event: InputEvent) -> void:
 	
 	if not dragging and event.is_action_pressed("select"):
 		_start_dragging()
-	
-	

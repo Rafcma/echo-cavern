@@ -1,3 +1,5 @@
+res://Scenes/BenchItemsDisplay
+res://components/transition_scene
 res://assets/sprites/UI-Menu
 res://data/items
 res://Scenes/_abilities
@@ -18,5 +20,3 @@ res://data/enemy_units
 res://Scenes/BattleUnit
 res://data/game_state
 res://Scenes/ManaBar
-res://Scenes/HealthBar
-res://Scenes/AudioPlayer

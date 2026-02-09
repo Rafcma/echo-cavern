@@ -25,6 +25,7 @@ id = &"bracelet"
 description = "+2 Armadura
 +2 Resistencia Magica"
 component = true
+sprite_coordinates = Vector2i(3, 0)
 modifiers = Dictionary[int, ExtResource("1_lrel4")]({
 5: SubResource("Resource_lrel4"),
 6: SubResource("Resource_0qfd6")

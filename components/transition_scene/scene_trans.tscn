@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://dc4o3uoyy7tpr"]
+
+[ext_resource type="Script" uid="uid://cwfk4p1jvjh8f" path="res://components/transition_scene/scene_trans.gd" id="1_ns2ta"]
+
+[node name="SceneTrans" type="CanvasLayer"]
+script = ExtResource("1_ns2ta")
+
+[node name="Fade" type="ColorRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.04689897, 2.7377373e-05, 0.084130846, 1)

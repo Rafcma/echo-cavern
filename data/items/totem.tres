@@ -17,6 +17,7 @@ name = "Totem"
 id = &"totem"
 description = "-5 Mana Máximo"
 component = true
+sprite_coordinates = Vector2i(1, 0)
 modifiers = Dictionary[int, ExtResource("1_wagfy")]({
 1: SubResource("Resource_wagfy")
 })

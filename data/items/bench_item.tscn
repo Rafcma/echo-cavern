@@ -1,0 +1,38 @@
+[gd_scene load_steps=8 format=3 uid="uid://bj3gq085xtne1"]
+
+[ext_resource type="Script" uid="uid://ceh0wvy7wxg5d" path="res://data/items/bench_item.gd" id="1_gxa2l"]
+[ext_resource type="Texture2D" uid="uid://b0jd8m1e307vt" path="res://assets/sprites/item_sprite/item_background.png" id="2_08dq7"]
+[ext_resource type="Resource" uid="uid://bua7h8xru2i4s" path="res://data/items/gem.tres" id="2_lklne"]
+[ext_resource type="Texture2D" uid="uid://doqbk3auswj1h" path="res://assets/sprites/item_sprite/item_sprites.png" id="3_lklne"]
+[ext_resource type="Script" uid="uid://bpfvys3yg0516" path="res://components/packed_sprite2d.gd" id="4_5smcn"]
+[ext_resource type="Script" uid="uid://dud5b2ur7bf8q" path="res://components/drag_and_drop.gd" id="5_lhx1h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iarct"]
+size = Vector2(22, 22)
+
+[node name="BenchItem" type="Area2D"]
+collision_layer = 16
+monitorable = false
+script = ExtResource("1_gxa2l")
+item = ExtResource("2_lklne")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_08dq7")
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_iarct")
+
+[node name="PackedSprite" type="Sprite2D" parent="."]
+texture = ExtResource("3_lklne")
+region_enabled = true
+region_rect = Rect2(160, 0, 32, 32)
+script = ExtResource("4_5smcn")
+coordinates = Vector2i(5, 0)
+metadata/_custom_type_script = "uid://bpfvys3yg0516"
+metadata/_edit_lock_ = true
+
+[node name="DragAndDrop" type="Node" parent="." node_paths=PackedStringArray("target")]
+script = ExtResource("5_lhx1h")
+target = NodePath("..")
+metadata/_custom_type_script = "uid://dud5b2ur7bf8q"

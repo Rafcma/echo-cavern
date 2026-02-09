@@ -1,5 +1,8 @@
-res://Scenes/BattleUnit/battle_unit.tscn
+res://Scenes/Arena/arena.tscn
 res://Scenes/Arena/tileset.tres
+res://data/items/gem.tres
+res://data/items/bracelet.tres
+res://data/items/dagger.tres
 res://data/units/Dredmour.tres
 res://data/units/Salazar.tres
 res://data/traits/_bonus/viking_bonus_lvl1.tres
@@ -10,13 +13,17 @@ res://data/units/Hellfire.tres
 res://data/units/Aiijar.tres
 res://data/units/Lylac.tres
 res://__ui/themes/tema-v4.tres
-res://data/items/gem.tres
-res://data/items/item.gd
+res://custom nodes/item_handler.gd
+res://Scenes/BattleUnit/battle_unit.tscn
 res://data/items/gem_ring.tres
-res://data/items/item_recipe.gd
 res://data/items/ring.tres
 res://data/items/glove.tres
-res://data/items/dagger.tres
-res://data/items/item_db.tres
 res://data/items/totem.tres
-res://data/items/sung.tres
+res://data/items/item_db.tres
+res://Scenes/BattleUnit/battle_unit.gd
+res://data/items/item.gd
+res://Scenes/Unit/unit.tscn
+res://Script/unit.gd
+res://data/items/bench_item.gd
+res://data/items/bench_item.tscn
+res://components/drag_and_drop.gd

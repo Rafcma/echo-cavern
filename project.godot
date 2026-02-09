@@ -20,6 +20,7 @@ config/icon="uid://dvf5k5g38vc75"
 MusicPlayer="*res://Scenes/AudioPlayer/music_player.tscn"
 SfxPlayer="*res://Scenes/AudioPlayer/sfx_player.tscn"
 UnitNavigation="*res://custom nodes/unit_navigation.gd"
+TransScene="*res://components/transition_scene/scene_trans.tscn"
 
 [display]
 
@@ -84,6 +85,7 @@ combination_menu={
 2d_physics/layer_2="enemy"
 2d_physics/layer_3="player_range"
 2d_physics/layer_4="enemy_range"
+2d_physics/layer_5="items"
 
 [rendering]
 

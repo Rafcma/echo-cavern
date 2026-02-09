@@ -10,6 +10,7 @@ signal quick_sell_pressed
 @onready var health_bar: ProgressBar = $HealthBar
 @onready var mana_bar: ProgressBar = $ManaBar
 @onready var tier_icon: TierIcon = $TierIcon
+@onready var item_handler: ItemHandler = $ItemHandler
 @onready var drag_and_drop: DragAndDrop = $DragAndDrop
 @onready var velocity_rotation: VelocityBasedRotation = $VelocityRotation
 @onready var outline_highlighter: OutlineHighlighter = $OutlineHighlighter

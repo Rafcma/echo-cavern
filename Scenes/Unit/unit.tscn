@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://dp3vb271t5osr"]
+[gd_scene load_steps=16 format=3 uid="uid://dp3vb271t5osr"]
 
 [ext_resource type="Script" uid="uid://br7xkva3gvoei" path="res://Script/unit.gd" id="1_15sed"]
 [ext_resource type="Texture2D" uid="uid://bjgvjtpm1bg8j" path="res://assets/sprites/rogues-outline.png" id="1_hgpyh"]
@@ -11,7 +11,9 @@
 [ext_resource type="PackedScene" uid="uid://bs5kfqu2dsqa0" path="res://Scenes/HealthBar/health_bar.tscn" id="6_5vvm1"]
 [ext_resource type="PackedScene" uid="uid://bsl0vdsn76w7a" path="res://Scenes/ManaBar/mana_bar.tscn" id="7_0merg"]
 [ext_resource type="Script" uid="uid://b7bl3nun7j84k" path="res://components/outline_highlighter.gd" id="7_kakeo"]
+[ext_resource type="Script" uid="uid://b1nmsjokss2e4" path="res://custom nodes/item_handler.gd" id="9_0merg"]
 [ext_resource type="Script" uid="uid://dp4u5babcr1h7" path="res://custom nodes/unit_animations.gd" id="9_uodik"]
+[ext_resource type="Resource" uid="uid://bucbxu2tg4bad" path="res://data/items/item_db.tres" id="10_jahmd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hgpyh"]
 size = Vector2(36, 36)
@@ -47,6 +49,11 @@ offset_top = -8.0
 offset_right = 11.0
 offset_bottom = 2.0
 stats = ExtResource("2_y2hb5")
+
+[node name="ItemHandler" type="Node" parent="."]
+script = ExtResource("9_0merg")
+item_db = ExtResource("10_jahmd")
+metadata/_custom_type_script = "uid://b1nmsjokss2e4"
 
 [node name="DragAndDrop" type="Node" parent="." node_paths=PackedStringArray("target")]
 script = ExtResource("4_iuf4a")

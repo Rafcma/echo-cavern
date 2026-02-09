@@ -24,5 +24,5 @@ func _ready() -> void:
 	shop.unit_bought.connect(unit_spawner.spawn_unit)
 	trait_tracker.traits_changed.connect(traits.update_traits)
 	
-	MusicPlayer.play(arena_music_stream)
+	MusicPlayer.play(arena_music_stream, 0.35)
 	UnitNavigation.initialize(battle_grid, game_area)
